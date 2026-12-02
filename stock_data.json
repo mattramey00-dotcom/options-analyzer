@@ -3,17 +3,17 @@
     "name": "Carnival Corporation Ltd.",
     "sector": "Consumer Cyclical",
     "industry": "Travel Services",
-    "price": 28.64,
-    "dayLow": 28.08,
-    "dayHigh": 28.71,
+    "price": 29.25,
+    "dayLow": 28.95,
+    "dayHigh": 29.81,
     "wk52Low": 21.45,
     "wk52High": 34.03,
-    "pe": 12.6,
-    "fwdPe": 11.1,
-    "eps": 2.27,
+    "pe": 12.8,
+    "fwdPe": 11.3,
+    "eps": 2.28,
     "fwdEps": 2.58,
-    "mktCap": "38.5B",
-    "avgVol": "21.1M",
+    "mktCap": "39.3B",
+    "avgVol": "20.8M",
     "div": 0.6,
     "divYield": "2.1%",
     "divYieldPct": 2.1,
@@ -58,11 +58,11 @@
       }
     ],
     "earningsDate": "Dec 18, 2026",
-    "daysToEarnings": 16,
+    "daysToEarnings": 15,
     "lastYearEarnings": {
       "q": "2025-11",
       "eps": 0.34,
-      "revenue": "38.5B",
+      "revenue": "39.3B",
       "reaction": "+/- TBD"
     },
     "prices52w": [
@@ -99,38 +99,38 @@
       {
         "ticker": "AMZN",
         "name": "Amazon.com, Inc.",
-        "price": 258.74,
-        "pe": 20.9,
+        "price": 263.12,
+        "pe": 21.3,
         "rating": "Buy",
-        "target": 326.34,
-        "chg": 5.3
+        "target": 326.5,
+        "chg": 7.1
       },
       {
         "ticker": "TSLA",
         "name": "Tesla, Inc.",
-        "price": 413.73,
-        "pe": 454.6,
+        "price": 423.34,
+        "pe": 465.3,
         "rating": "Buy",
         "target": 421.98,
-        "chg": 2.5
+        "chg": 4.8
       },
       {
         "ticker": "HD",
         "name": "Home Depot, Inc. (The)",
-        "price": 355.29,
+        "price": 357.11,
         "pe": 24.7,
         "rating": "Buy",
         "target": 375.34,
-        "chg": 4.1
+        "chg": 4.7
       },
       {
         "ticker": "NKE",
         "name": "Nike, Inc.",
-        "price": 36.27,
-        "pe": 17.4,
+        "price": 35.67,
+        "pe": 17.1,
         "rating": "Hold",
         "target": 36.5,
-        "chg": -7.3
+        "chg": -7.8
       }
     ],
     "description": "Carnival Corporation Ltd., a cruise company, provides leisure travel services. The company operates through four segments: North America Cruise Operations, Europe Cruise Operations, Cruise Support, and Tour and Other. It operates port destinations and islands, as well as owns and operates hotels, lodges, glass-domed railcars, and motorcoaches. The company offers its services under the AIDA Cruises, Carnival Cruise Line, Costa Cruises, Cunard, Holland America Line, P&O Cruises (Australia), P&O Cr",
@@ -153,26 +153,26 @@
         39.0
       ],
       "calls": [
-        9.77,
-        7.47,
-        5.32,
-        3.16,
-        1.36,
-        1.71,
-        2.05,
-        2.4,
-        2.74
+        10.38,
+        8.02,
+        5.85,
+        3.69,
+        1.53,
+        1.62,
+        1.96,
+        2.3,
+        2.64
       ],
       "puts": [
-        2.64,
-        2.3,
-        1.95,
-        1.61,
-        1.62,
-        3.78,
-        5.94,
-        8.09,
-        10.49
+        2.71,
+        2.37,
+        2.03,
+        1.69,
+        1.35,
+        3.27,
+        5.43,
+        7.59,
+        9.89
       ],
       "expiry": "Dec 31, 2026 (est.)"
     },
@@ -248,10 +248,10 @@
       ]
     },
     "momentum": {
-      "day5": 2.6,
-      "day30": -0.2,
-      "day90": 23.9,
-      "trend": "Mixed"
+      "day5": 4.4,
+      "day30": 0.7,
+      "day90": 25.2,
+      "trend": "Bullish"
     },
     "growthMetrics": {
       "revenueGrowth": 3.5,
@@ -261,10 +261,10 @@
       "signal": "Growing"
     },
     "impliedVolatility": {
-      "iv": 0.0,
-      "expectedMovePct": 0.0,
-      "expectedMoveDollar": 0.0,
-      "signal": "Low IV"
+      "iv": 46.3,
+      "expectedMovePct": 9.4,
+      "expectedMoveDollar": 2.74,
+      "signal": "Moderate IV"
     },
     "fundamentalsExtra": {
       "profitMargin": 11.4,
@@ -275,7 +275,7 @@
       "floatShares": "1.2B",
       "sharesOutstanding": "1.3B",
       "exDivDate": "1793923200",
-      "earningsEstRevision": 13.7
+      "earningsEstRevision": 13.2
     },
     "earningsMove": {
       "avgAbsMovePct": 4.4,
@@ -286,8 +286,8 @@
         1.5,
         6.2
       ],
-      "impliedMovePct": 0.0,
-      "edgeRatio": null
+      "impliedMovePct": 9.4,
+      "edgeRatio": 2.14
     },
     "guidance": {
       "flag": "unknown",
@@ -300,8 +300,8 @@
       "note": ""
     },
     "score": {
-      "total": 62,
-      "grade": "OKAY",
+      "total": 77,
+      "grade": "STRONG",
       "partial": false,
       "partialNote": "",
       "components": [
@@ -310,7 +310,7 @@
           "label": "Price band ($15\u201320 sweet spot)",
           "max": 12,
           "points": 6,
-          "detail": "$28.64 \u2014 in the $10\u201330 outer band",
+          "detail": "$29.25 \u2014 in the $10\u201330 outer band",
           "available": true
         },
         {
@@ -318,15 +318,15 @@
           "label": "P/E valuation",
           "max": 12,
           "points": 12,
-          "detail": "P/E 12.6 (threshold < 50, S&P avg ~16)",
+          "detail": "P/E 12.8 (threshold < 50, S&P avg ~16)",
           "available": true
         },
         {
           "key": "position",
           "label": "52-week position",
           "max": 10,
-          "points": 6,
-          "detail": "15.8% below the 52-week high ($34.03)",
+          "points": 4,
+          "detail": "14.0% below the 52-week high ($34.03)",
           "available": true
         },
         {
@@ -342,7 +342,7 @@
           "label": "Days to earnings",
           "max": 8,
           "points": 8,
-          "detail": "16 days to earnings (target \u2265 7 for entry)",
+          "detail": "15 days to earnings (target \u2265 7 for entry)",
           "available": true
         },
         {
@@ -357,8 +357,8 @@
           "key": "premium",
           "label": "Premium edge (implied vs realized move)",
           "max": 12,
-          "points": 0,
-          "detail": "Implied move \u00b10.0% vs realized avg \u00b14.4% (ratio 0.00\u00d7) \u2014 premium underpays vs the stock's actual earnings moves",
+          "points": 12,
+          "detail": "Implied move \u00b19.4% vs realized avg \u00b14.4% (ratio 2.14\u00d7) \u2014 premium overpays vs history",
           "available": true
         },
         {
@@ -373,8 +373,8 @@
           "key": "momentum",
           "label": "Price momentum",
           "max": 6,
-          "points": 1,
-          "detail": "5d +2.6% \u2022 30d -0.2% \u2022 90d +23.9%",
+          "points": 6,
+          "detail": "5d +4.4% \u2022 30d +0.7% \u2022 90d +25.2%",
           "available": true
         },
         {
@@ -398,7 +398,7 @@
     },
     "direction": {
       "verdict": "mixed",
-      "score": -1,
+      "score": 0,
       "signals": [
         {
           "key": "analyst",
@@ -415,8 +415,8 @@
         {
           "key": "momentum",
           "label": "Momentum",
-          "lean": "flat",
-          "detail": "Price trend is Mixed"
+          "lean": "up",
+          "detail": "Price trend is Bullish"
         },
         {
           "key": "surprises",
@@ -446,7 +446,7 @@
           "label": "Catalyst (dated earnings event \u2264 ~30d)",
           "max": 15,
           "points": 15,
-          "detail": "Earnings in 16 days \u2014 in the entry sweet spot \u2014 close enough to ignite, far enough to position",
+          "detail": "Earnings in 15 days \u2014 in the entry sweet spot \u2014 close enough to ignite, far enough to position",
           "available": true
         },
         {
@@ -478,7 +478,7 @@
           "label": "Liquidity (average daily volume)",
           "max": 10,
           "points": 10,
-          "detail": "Average volume 21,086,667 shares/day \u2014 deep liquidity; getting out is not the problem",
+          "detail": "Average volume 20,832,946 shares/day \u2014 deep liquidity; getting out is not the problem",
           "available": true
         }
       ],
@@ -493,17 +493,17 @@
     "name": "AT&T Inc.",
     "sector": "Communication Services",
     "industry": "Telecom Services",
-    "price": 23.1,
-    "dayLow": 22.75,
-    "dayHigh": 23.25,
+    "price": 23.09,
+    "dayLow": 22.88,
+    "dayHigh": 23.14,
     "wk52Low": 19.89,
     "wk52High": 29.44,
-    "pe": 12.4,
+    "pe": 12.6,
     "fwdPe": 8.9,
-    "eps": 1.87,
+    "eps": 1.84,
     "fwdEps": 2.6,
     "mktCap": "155.6B",
-    "avgVol": "45.5M",
+    "avgVol": "46.0M",
     "div": 1.11,
     "divYield": "4.8%",
     "divYieldPct": 4.8,
@@ -548,7 +548,7 @@
       }
     ],
     "earningsDate": "Jan 27, 2027",
-    "daysToEarnings": 56,
+    "daysToEarnings": 55,
     "lastYearEarnings": {
       "q": "2025-12",
       "eps": 0.52,
@@ -589,38 +589,38 @@
       {
         "ticker": "GOOGL",
         "name": "Alphabet Inc.",
-        "price": 295.16,
+        "price": 293.15,
         "pe": 15.3,
         "rating": "Buy",
         "target": 394.33,
-        "chg": 5.8
+        "chg": 5.1
       },
       {
         "ticker": "META",
         "name": "Meta Platforms, Inc.",
-        "price": 633.47,
-        "pe": 21.6,
+        "price": 644.62,
+        "pe": 21.3,
         "rating": "Buy",
-        "target": 842.54,
-        "chg": 4.4
+        "target": 844.26,
+        "chg": 6.2
       },
       {
         "ticker": "DIS",
         "name": "Walt Disney Company (The)",
-        "price": 128.59,
-        "pe": 22.3,
+        "price": 130.27,
+        "pe": 23.1,
         "rating": "Buy",
         "target": 131.34,
-        "chg": 13.7
+        "chg": 15.2
       },
       {
         "ticker": "NFLX",
         "name": "Netflix, Inc.",
-        "price": 61.58,
-        "pe": 17.8,
+        "price": 60.3,
+        "pe": 17.6,
         "rating": "Buy",
         "target": 84.55,
-        "chg": -1.2
+        "chg": -3.3
       }
     ],
     "description": "AT&T Inc. provides telecommunications and technology services worldwide. It operates through two segments, Communications and Latin America. The Communications segment offers wireless voice and data communications services; and sells handsets, wireless data cards, wireless computing devices, carrying cases/protective covers, and wireless chargers through its own company-owned stores, agents, and third-party retail stores. It also provides AT&T Dedicated Internet, fiber ethernet and broadband, fi",
@@ -645,24 +645,24 @@
       "calls": [
         10.26,
         7.76,
-        5.65,
-        3.67,
-        1.7,
-        2.12,
-        2.65,
-        3.17,
-        3.7
+        5.64,
+        3.66,
+        1.68,
+        2.11,
+        2.63,
+        3.15,
+        3.67
       ],
       "puts": [
-        3.74,
-        3.22,
-        2.69,
-        2.17,
-        1.64,
+        3.71,
+        3.19,
+        2.67,
+        2.15,
+        1.63,
         3.51,
         5.49,
-        7.56,
-        10.06
+        7.57,
+        10.07
       ],
       "expiry": "Feb 09, 2027 (est.)"
     },
@@ -725,9 +725,9 @@
       ]
     },
     "momentum": {
-      "day5": 3.6,
-      "day30": 7.9,
-      "day90": -10.1,
+      "day5": 0.5,
+      "day30": 8.0,
+      "day90": -10.8,
       "trend": "Bullish"
     },
     "growthMetrics": {
@@ -738,9 +738,9 @@
       "signal": "Growing"
     },
     "impliedVolatility": {
-      "iv": 0.0,
-      "expectedMovePct": 0.0,
-      "expectedMoveDollar": 0.0,
+      "iv": 26.4,
+      "expectedMovePct": 10.2,
+      "expectedMoveDollar": 2.36,
       "signal": "Low IV"
     },
     "fundamentalsExtra": {
@@ -752,7 +752,7 @@
       "floatShares": "6.7B",
       "sharesOutstanding": "6.7B",
       "exDivDate": "1791504000",
-      "earningsEstRevision": 38.8
+      "earningsEstRevision": 41.1
     },
     "earningsMove": {
       "avgAbsMovePct": 2.4,
@@ -763,8 +763,8 @@
         6.1,
         0.7
       ],
-      "impliedMovePct": 0.0,
-      "edgeRatio": null
+      "impliedMovePct": 10.2,
+      "edgeRatio": 4.25
     },
     "guidance": {
       "flag": "unknown",
@@ -777,8 +777,8 @@
       "note": ""
     },
     "score": {
-      "total": 74,
-      "grade": "OKAY",
+      "total": 86,
+      "grade": "STRONG",
       "partial": false,
       "partialNote": "",
       "components": [
@@ -787,7 +787,7 @@
           "label": "Price band ($15\u201320 sweet spot)",
           "max": 12,
           "points": 9,
-          "detail": "$23.10 \u2014 in the $12\u201325 workable band",
+          "detail": "$23.09 \u2014 in the $12\u201325 workable band",
           "available": true
         },
         {
@@ -795,7 +795,7 @@
           "label": "P/E valuation",
           "max": 12,
           "points": 12,
-          "detail": "P/E 12.4 (threshold < 50, S&P avg ~16)",
+          "detail": "P/E 12.6 (threshold < 50, S&P avg ~16)",
           "available": true
         },
         {
@@ -803,7 +803,7 @@
           "label": "52-week position",
           "max": 10,
           "points": 8,
-          "detail": "21.5% below the 52-week high ($29.44)",
+          "detail": "21.6% below the 52-week high ($29.44)",
           "available": true
         },
         {
@@ -819,7 +819,7 @@
           "label": "Days to earnings",
           "max": 8,
           "points": 8,
-          "detail": "56 days to earnings (target \u2265 7 for entry)",
+          "detail": "55 days to earnings (target \u2265 7 for entry)",
           "available": true
         },
         {
@@ -834,8 +834,8 @@
           "key": "premium",
           "label": "Premium edge (implied vs realized move)",
           "max": 12,
-          "points": 0,
-          "detail": "Implied move \u00b10.0% vs realized avg \u00b12.4% (ratio 0.00\u00d7) \u2014 premium underpays vs the stock's actual earnings moves",
+          "points": 12,
+          "detail": "Implied move \u00b110.2% vs realized avg \u00b12.4% (ratio 4.25\u00d7) \u2014 premium overpays vs history",
           "available": true
         },
         {
@@ -851,7 +851,7 @@
           "label": "Price momentum",
           "max": 6,
           "points": 6,
-          "detail": "5d +3.6% \u2022 30d +7.9% \u2022 90d -10.1%",
+          "detail": "5d +0.5% \u2022 30d +8.0% \u2022 90d -10.8%",
           "available": true
         },
         {
@@ -923,7 +923,7 @@
           "label": "Catalyst (dated earnings event \u2264 ~30d)",
           "max": 15,
           "points": 0,
-          "detail": "Next earnings ~56 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
+          "detail": "Next earnings ~55 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
           "available": true
         },
         {
@@ -955,7 +955,7 @@
           "label": "Liquidity (average daily volume)",
           "max": 10,
           "points": 10,
-          "detail": "Average volume 45,519,709 shares/day \u2014 deep liquidity; getting out is not the problem",
+          "detail": "Average volume 45,957,770 shares/day \u2014 deep liquidity; getting out is not the problem",
           "available": true
         }
       ],
@@ -972,17 +972,17 @@
     "name": "Huntington Bancshares Incorporated",
     "sector": "Financial Services",
     "industry": "Banks - Regional",
-    "price": 14.9,
-    "dayLow": 14.88,
-    "dayHigh": 15.09,
+    "price": 14.72,
+    "dayLow": 14.65,
+    "dayHigh": 14.89,
     "wk52Low": 14.23,
     "wk52High": 19.46,
-    "pe": 12.1,
-    "fwdPe": 8.5,
+    "pe": 12.0,
+    "fwdPe": 8.4,
     "eps": 1.23,
     "fwdEps": 1.75,
-    "mktCap": "30.0B",
-    "avgVol": "24.4M",
+    "mktCap": "29.7B",
+    "avgVol": "24.2M",
     "div": 0.62,
     "divYield": "4.2%",
     "divYieldPct": 4.2,
@@ -1027,11 +1027,11 @@
       }
     ],
     "earningsDate": "Jan 21, 2027",
-    "daysToEarnings": 50,
+    "daysToEarnings": 49,
     "lastYearEarnings": {
       "q": "2025-12",
       "eps": 0.37,
-      "revenue": "30.0B",
+      "revenue": "29.7B",
       "reaction": "+/- TBD"
     },
     "prices52w": [
@@ -1068,38 +1068,38 @@
       {
         "ticker": "JPM",
         "name": "JP Morgan Chase & Co.",
-        "price": 322.31,
-        "pe": 13.5,
+        "price": 326.2,
+        "pe": 13.6,
         "rating": "Buy",
-        "target": 373.65,
-        "chg": -5.4
+        "target": 374.12,
+        "chg": -4.2
       },
       {
         "ticker": "BAC",
         "name": "Bank of America Corporation",
-        "price": 48.64,
-        "pe": 11.6,
+        "price": 48.97,
+        "pe": 11.7,
         "rating": "Buy",
-        "target": 62.48,
-        "chg": -1.9
+        "target": 62.11,
+        "chg": -1.2
       },
       {
         "ticker": "GS",
         "name": "Goldman Sachs Group, Inc. (The)",
-        "price": 830.53,
-        "pe": 11.8,
+        "price": 850.59,
+        "pe": 12.2,
         "rating": "Buy",
         "target": 1031.19,
-        "chg": -7.6
+        "chg": -5.4
       },
       {
         "ticker": "MS",
         "name": "Morgan Stanley",
-        "price": 172.13,
-        "pe": 13.7,
+        "price": 176.28,
+        "pe": 14.0,
         "rating": "Buy",
         "target": 211.5,
-        "chg": -7.3
+        "chg": -5.1
       }
     ],
     "description": "Huntington Bancshares Incorporated operates as the bank holding company for The Huntington National Bank that provides commercial, consumer, and mortgage banking services. It offers financial products and services to consumer and business customers, including deposits, lending, payments, mortgage banking, dealer financing, investment management, trust, brokerage, insurance, and other financial products and services. The company also provides 24-Hour Grace, Asterisk-Free Checking, Money Scout, $5",
@@ -1122,26 +1122,26 @@
         19
       ],
       "calls": [
-        4.11,
-        3.32,
-        2.52,
-        1.72,
-        1.02,
-        1.22,
-        1.42,
-        1.62,
-        1.82
+        3.96,
+        3.16,
+        2.36,
+        1.56,
+        1.03,
+        1.23,
+        1.43,
+        1.63,
+        1.83
       ],
       "puts": [
-        1.78,
-        1.58,
-        1.38,
-        1.18,
-        1.08,
-        1.88,
-        2.68,
-        3.48,
-        4.27
+        1.72,
+        1.52,
+        1.32,
+        1.12,
+        1.2,
+        2.0,
+        2.8,
+        3.6,
+        4.4
       ],
       "expiry": "Feb 03, 2027 (est.)"
     },
@@ -1217,10 +1217,10 @@
       ]
     },
     "momentum": {
-      "day5": 1.2,
-      "day30": -5.6,
-      "day90": -8.4,
-      "trend": "Mixed"
+      "day5": -1.0,
+      "day30": -7.2,
+      "day90": -12.8,
+      "trend": "Bearish"
     },
     "growthMetrics": {
       "revenueGrowth": 32.2,
@@ -1230,9 +1230,9 @@
       "signal": "Strong"
     },
     "impliedVolatility": {
-      "iv": 1.6,
-      "expectedMovePct": 0.6,
-      "expectedMoveDollar": 0.09,
+      "iv": 29.1,
+      "expectedMovePct": 10.7,
+      "expectedMoveDollar": 1.57,
       "signal": "Low IV"
     },
     "fundamentalsExtra": {
@@ -1255,8 +1255,8 @@
         1.6,
         0.5
       ],
-      "impliedMovePct": 0.6,
-      "edgeRatio": 0.3
+      "impliedMovePct": 10.7,
+      "edgeRatio": 5.35
     },
     "guidance": {
       "flag": "unknown",
@@ -1269,8 +1269,8 @@
       "note": "Ex-dividend date 2026-12-18 falls inside the covered-call holding window \u2014 an in-the-money short call is likely to be exercised early (the day before the ex-date). Plan strike/expiry around it."
     },
     "score": {
-      "total": 66,
-      "grade": "OKAY",
+      "total": 78,
+      "grade": "STRONG",
       "partial": false,
       "partialNote": "",
       "components": [
@@ -1279,7 +1279,7 @@
           "label": "Price band ($15\u201320 sweet spot)",
           "max": 12,
           "points": 9,
-          "detail": "$14.90 \u2014 in the $12\u201325 workable band",
+          "detail": "$14.72 \u2014 in the $12\u201325 workable band",
           "available": true
         },
         {
@@ -1287,7 +1287,7 @@
           "label": "P/E valuation",
           "max": 12,
           "points": 12,
-          "detail": "P/E 12.1 (threshold < 50, S&P avg ~16)",
+          "detail": "P/E 12.0 (threshold < 50, S&P avg ~16)",
           "available": true
         },
         {
@@ -1295,7 +1295,7 @@
           "label": "52-week position",
           "max": 10,
           "points": 8,
-          "detail": "23.4% below the 52-week high ($19.46)",
+          "detail": "24.4% below the 52-week high ($19.46)",
           "available": true
         },
         {
@@ -1311,7 +1311,7 @@
           "label": "Days to earnings",
           "max": 8,
           "points": 8,
-          "detail": "50 days to earnings (target \u2265 7 for entry)",
+          "detail": "49 days to earnings (target \u2265 7 for entry)",
           "available": true
         },
         {
@@ -1326,8 +1326,8 @@
           "key": "premium",
           "label": "Premium edge (implied vs realized move)",
           "max": 12,
-          "points": 0,
-          "detail": "Implied move \u00b10.6% vs realized avg \u00b12.0% (ratio 0.30\u00d7) \u2014 premium underpays vs the stock's actual earnings moves",
+          "points": 12,
+          "detail": "Implied move \u00b110.7% vs realized avg \u00b12.0% (ratio 5.35\u00d7) \u2014 premium overpays vs history",
           "available": true
         },
         {
@@ -1342,8 +1342,8 @@
           "key": "momentum",
           "label": "Price momentum",
           "max": 6,
-          "points": 1,
-          "detail": "5d +1.2% \u2022 30d -5.6% \u2022 90d -8.4%",
+          "points": 0,
+          "detail": "5d -1.0% \u2022 30d -7.2% \u2022 90d -12.8%",
           "available": true
         },
         {
@@ -1367,7 +1367,7 @@
     },
     "direction": {
       "verdict": "mixed",
-      "score": 1,
+      "score": 0,
       "signals": [
         {
           "key": "analyst",
@@ -1384,8 +1384,8 @@
         {
           "key": "momentum",
           "label": "Momentum",
-          "lean": "flat",
-          "detail": "Price trend is Mixed"
+          "lean": "down",
+          "detail": "Price trend is Bearish"
         },
         {
           "key": "surprises",
@@ -1415,7 +1415,7 @@
           "label": "Catalyst (dated earnings event \u2264 ~30d)",
           "max": 15,
           "points": 0,
-          "detail": "Next earnings ~50 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
+          "detail": "Next earnings ~49 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
           "available": true
         },
         {
@@ -1447,7 +1447,7 @@
           "label": "Liquidity (average daily volume)",
           "max": 10,
           "points": 10,
-          "detail": "Average volume 24,362,639 shares/day \u2014 deep liquidity; getting out is not the problem",
+          "detail": "Average volume 24,240,767 shares/day \u2014 deep liquidity; getting out is not the problem",
           "available": true
         }
       ],
@@ -1553,16 +1553,16 @@
     "name": "VICI Properties Inc.",
     "sector": "Real Estate",
     "industry": "REIT - Diversified",
-    "price": 24.59,
-    "dayLow": 24.57,
-    "dayHigh": 25.12,
+    "price": 24.5,
+    "dayLow": 24.44,
+    "dayHigh": 24.75,
     "wk52Low": 22.43,
     "wk52High": 30.48,
-    "pe": 11.4,
-    "fwdPe": 8.3,
+    "pe": 11.3,
+    "fwdPe": 8.2,
     "eps": 2.16,
     "fwdEps": 2.97,
-    "mktCap": "27.1B",
+    "mktCap": "27.0B",
     "avgVol": "10.1M",
     "div": 1.84,
     "divYield": "7.5%",
@@ -1608,11 +1608,11 @@
       }
     ],
     "earningsDate": "Feb 24, 2027",
-    "daysToEarnings": 84,
+    "daysToEarnings": 83,
     "lastYearEarnings": {
       "q": "2025-12",
       "eps": 0.57,
-      "revenue": "27.1B",
+      "revenue": "27.0B",
       "reaction": "+/- TBD"
     },
     "prices52w": [
@@ -1649,38 +1649,38 @@
       {
         "ticker": "AMT",
         "name": "American Tower Corporation (REI",
-        "price": 184.57,
-        "pe": 26.0,
+        "price": 182.74,
+        "pe": 26.1,
         "rating": "Buy",
         "target": 216.12,
-        "chg": -2.0
+        "chg": -3.0
       },
       {
         "ticker": "PLD",
         "name": "Prologis, Inc.",
-        "price": 126.68,
+        "price": 128.18,
         "pe": 27.9,
-        "rating": "Buy",
+        "rating": "Hold",
         "target": 152.07,
-        "chg": -2.3
+        "chg": -1.1
       },
       {
         "ticker": "CCI",
         "name": "Crown Castle Inc.",
-        "price": 85.07,
-        "pe": 34.2,
+        "price": 83.92,
+        "pe": 34.1,
         "rating": "Buy",
         "target": 93.61,
-        "chg": -2.3
+        "chg": -3.6
       },
       {
         "ticker": "EQIX",
         "name": "Equinix, Inc.",
-        "price": 983.3,
-        "pe": 59.1,
+        "price": 1020.22,
+        "pe": 61.3,
         "rating": "Buy",
         "target": 1234.88,
-        "chg": -0.5
+        "chg": 3.2
       }
     ],
     "description": "VICI Properties Inc. is a real estate investment trust that owns one of the largest portfolios of market-leading gaming, hospitality, wellness, entertainment and leisure destinations, including Caesars Palace Las Vegas, MGM Grand and the Venetian Resort Las Vegas. VICI Properties owns 103 experiential assets across a geographically diverse portfolio consisting of 63 gaming properties and 40 other experiential properties across the United States and Canada. The portfolio is comprised of approxima",
@@ -1692,37 +1692,37 @@
     "peerMismatch": "Review VICI vs peers on Finviz and Fidelity research. Compare P/E, margins, and growth rates to identify why this stock may trade at a premium or discount.",
     "options": {
       "strikes": [
-        15.0,
-        17.5,
-        20.0,
-        22.5,
-        25.0,
-        27.5,
-        30.0,
-        32.5,
-        35.0
+        14.0,
+        16.5,
+        19.0,
+        21.5,
+        24.0,
+        26.5,
+        29.0,
+        31.5,
+        34.0
       ],
       "calls": [
-        9.79,
-        7.37,
-        5.49,
-        3.61,
-        2.14,
-        2.76,
-        3.38,
-        4.01,
-        4.63
+        10.7,
+        8.2,
+        6.16,
+        4.27,
+        2.39,
+        2.52,
+        3.14,
+        3.75,
+        4.37
       ],
       "puts": [
-        4.42,
-        3.8,
-        3.18,
-        2.56,
-        2.35,
-        4.22,
-        6.1,
-        8.11,
-        10.61
+        4.62,
+        4.0,
+        3.38,
+        2.76,
+        2.14,
+        3.53,
+        5.41,
+        7.29,
+        9.71
       ],
       "expiry": "Mar 09, 2027 (est.)"
     },
@@ -1785,10 +1785,10 @@
       ]
     },
     "momentum": {
-      "day5": 1.8,
-      "day30": 0.5,
-      "day90": -1.9,
-      "trend": "Bullish"
+      "day5": -2.5,
+      "day30": 0.3,
+      "day90": -2.7,
+      "trend": "Mixed"
     },
     "growthMetrics": {
       "revenueGrowth": 5.8,
@@ -1798,9 +1798,9 @@
       "signal": "Growing"
     },
     "impliedVolatility": {
-      "iv": 3.1,
-      "expectedMovePct": 1.5,
-      "expectedMoveDollar": 0.37,
+      "iv": 21.6,
+      "expectedMovePct": 10.3,
+      "expectedMoveDollar": 2.52,
       "signal": "Low IV"
     },
     "fundamentalsExtra": {
@@ -1823,8 +1823,8 @@
         3.3,
         2.0
       ],
-      "impliedMovePct": 1.5,
-      "edgeRatio": 0.83
+      "impliedMovePct": 10.3,
+      "edgeRatio": 5.72
     },
     "guidance": {
       "flag": "unknown",
@@ -1837,7 +1837,7 @@
       "note": ""
     },
     "score": {
-      "total": 66,
+      "total": 74,
       "grade": "OKAY",
       "partial": false,
       "partialNote": "",
@@ -1847,7 +1847,7 @@
           "label": "Price band ($15\u201320 sweet spot)",
           "max": 12,
           "points": 9,
-          "detail": "$24.59 \u2014 in the $12\u201325 workable band",
+          "detail": "$24.50 \u2014 in the $12\u201325 workable band",
           "available": true
         },
         {
@@ -1855,7 +1855,7 @@
           "label": "P/E valuation",
           "max": 12,
           "points": 12,
-          "detail": "P/E 11.4 (threshold < 50, S&P avg ~16)",
+          "detail": "P/E 11.3 (threshold < 50, S&P avg ~16)",
           "available": true
         },
         {
@@ -1863,7 +1863,7 @@
           "label": "52-week position",
           "max": 10,
           "points": 6,
-          "detail": "19.3% below the 52-week high ($30.48)",
+          "detail": "19.6% below the 52-week high ($30.48)",
           "available": true
         },
         {
@@ -1879,7 +1879,7 @@
           "label": "Days to earnings",
           "max": 8,
           "points": 8,
-          "detail": "84 days to earnings (target \u2265 7 for entry)",
+          "detail": "83 days to earnings (target \u2265 7 for entry)",
           "available": true
         },
         {
@@ -1894,8 +1894,8 @@
           "key": "premium",
           "label": "Premium edge (implied vs realized move)",
           "max": 12,
-          "points": 2,
-          "detail": "Implied move \u00b11.5% vs realized avg \u00b11.8% (ratio 0.83\u00d7) \u2014 premium underpays vs the stock's actual earnings moves",
+          "points": 12,
+          "detail": "Implied move \u00b110.3% vs realized avg \u00b11.8% (ratio 5.72\u00d7) \u2014 premium overpays vs history",
           "available": true
         },
         {
@@ -1910,8 +1910,8 @@
           "key": "momentum",
           "label": "Price momentum",
           "max": 6,
-          "points": 6,
-          "detail": "5d +1.8% \u2022 30d +0.5% \u2022 90d -1.9%",
+          "points": 4,
+          "detail": "5d -2.5% \u2022 30d +0.3% \u2022 90d -2.7%",
           "available": true
         },
         {
@@ -1935,7 +1935,7 @@
     },
     "direction": {
       "verdict": "mixed",
-      "score": 1,
+      "score": 0,
       "signals": [
         {
           "key": "analyst",
@@ -1952,8 +1952,8 @@
         {
           "key": "momentum",
           "label": "Momentum",
-          "lean": "up",
-          "detail": "Price trend is Bullish"
+          "lean": "flat",
+          "detail": "Price trend is Mixed"
         },
         {
           "key": "surprises",
@@ -1983,7 +1983,7 @@
           "label": "Catalyst (dated earnings event \u2264 ~30d)",
           "max": 15,
           "points": 0,
-          "detail": "Next earnings ~84 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
+          "detail": "Next earnings ~83 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
           "available": true
         },
         {
@@ -2015,7 +2015,7 @@
           "label": "Liquidity (average daily volume)",
           "max": 10,
           "points": 8,
-          "detail": "Average volume 10,078,366 shares/day \u2014 deep liquidity; getting out is not the problem",
+          "detail": "Average volume 10,135,967 shares/day \u2014 deep liquidity; getting out is not the problem",
           "available": true
         }
       ],
@@ -2032,20 +2032,20 @@
     "name": "Starwood Property Trust, Inc.",
     "sector": "Real Estate",
     "industry": "REIT - Mortgage",
-    "price": 11.39,
-    "dayLow": 11.27,
-    "dayHigh": 11.45,
+    "price": 11.1,
+    "dayLow": 10.98,
+    "dayHigh": 11.11,
     "wk52Low": 10.72,
     "wk52High": 18.66,
     "pe": -1,
-    "fwdPe": 6.9,
+    "fwdPe": 6.7,
     "eps": -0.67,
     "fwdEps": 1.66,
-    "mktCap": "4.3B",
-    "avgVol": "6.2M",
+    "mktCap": "4.1B",
+    "avgVol": "6.3M",
     "div": 1.92,
-    "divYield": "16.9%",
-    "divYieldPct": 16.9,
+    "divYield": "17.3%",
+    "divYieldPct": 17.3,
     "divYieldSuspect": false,
     "beta": 1.07,
     "shortInt": "6.1%",
@@ -2087,11 +2087,11 @@
       }
     ],
     "earningsDate": "Feb 25, 2027",
-    "daysToEarnings": 85,
+    "daysToEarnings": 84,
     "lastYearEarnings": {
       "q": "2025-12",
       "eps": 0.42,
-      "revenue": "4.3B",
+      "revenue": "4.1B",
       "reaction": "+/- TBD"
     },
     "prices52w": [
@@ -2128,38 +2128,38 @@
       {
         "ticker": "AMT",
         "name": "American Tower Corporation (REI",
-        "price": 184.57,
-        "pe": 26.0,
+        "price": 182.74,
+        "pe": 26.1,
         "rating": "Buy",
         "target": 216.12,
-        "chg": -2.0
+        "chg": -3.0
       },
       {
         "ticker": "PLD",
         "name": "Prologis, Inc.",
-        "price": 126.68,
+        "price": 128.18,
         "pe": 27.9,
-        "rating": "Buy",
+        "rating": "Hold",
         "target": 152.07,
-        "chg": -2.3
+        "chg": -1.1
       },
       {
         "ticker": "CCI",
         "name": "Crown Castle Inc.",
-        "price": 85.07,
-        "pe": 34.2,
+        "price": 83.92,
+        "pe": 34.1,
         "rating": "Buy",
         "target": 93.61,
-        "chg": -2.3
+        "chg": -3.6
       },
       {
         "ticker": "EQIX",
         "name": "Equinix, Inc.",
-        "price": 983.3,
-        "pe": 59.1,
+        "price": 1020.22,
+        "pe": 61.3,
         "rating": "Buy",
         "target": 1234.88,
-        "chg": -0.5
+        "chg": 3.2
       }
     ],
     "description": "Starwood Property Trust, Inc. operates as a real estate investment trust (REIT) in the United States and internationally. It operates through four segments: Commercial and Residential Lending; Infrastructure Lending; Property; and Investing and Servicing. The Commercial and Residential Lending segment originates, acquires, finances, and manages commercial first mortgages, non-agency residential mortgages, subordinated mortgages, mezzanine loans, preferred equity, commercial mortgage-backed secur",
@@ -2182,26 +2182,26 @@
         15
       ],
       "calls": [
-        4.48,
-        3.49,
-        2.74,
-        1.99,
-        1.24,
-        1.1,
-        1.35,
-        1.6,
-        1.85
+        4.19,
+        3.25,
+        2.5,
+        1.75,
+        1.0,
+        1.14,
+        1.39,
+        1.64,
+        1.89
       ],
       "puts": [
-        2.05,
-        1.8,
-        1.55,
-        1.3,
-        1.05,
-        1.41,
-        2.16,
-        2.91,
-        3.7
+        1.94,
+        1.69,
+        1.44,
+        1.19,
+        0.95,
+        1.6,
+        2.35,
+        3.1,
+        3.99
       ],
       "expiry": "Mar 10, 2027 (est.)"
     },
@@ -2283,10 +2283,10 @@
       ]
     },
     "momentum": {
-      "day5": 3.5,
-      "day30": -6.6,
-      "day90": -24.1,
-      "trend": "Mixed"
+      "day5": -3.1,
+      "day30": -11.4,
+      "day90": -27.7,
+      "trend": "Bearish"
     },
     "growthMetrics": {
       "revenueGrowth": null,
@@ -2296,10 +2296,10 @@
       "signal": "Unknown"
     },
     "impliedVolatility": {
-      "iv": 0.0,
-      "expectedMovePct": 0.0,
-      "expectedMoveDollar": 0.0,
-      "signal": "Low IV"
+      "iv": 41.8,
+      "expectedMovePct": 20.1,
+      "expectedMoveDollar": 2.23,
+      "signal": "Moderate IV"
     },
     "fundamentalsExtra": {
       "profitMargin": -72.8,
@@ -2321,8 +2321,8 @@
         3.7,
         8.2
       ],
-      "impliedMovePct": 0.0,
-      "edgeRatio": null
+      "impliedMovePct": 20.1,
+      "edgeRatio": 5.58
     },
     "guidance": {
       "flag": "unknown",
@@ -2335,8 +2335,8 @@
       "note": ""
     },
     "score": {
-      "total": 43,
-      "grade": "WEAK",
+      "total": 55,
+      "grade": "OKAY",
       "partial": true,
       "partialNote": "Partial data \u2014 not measured: Revenue growth. Score rescaled over the 96 measurable points.",
       "components": [
@@ -2345,7 +2345,7 @@
           "label": "Price band ($15\u201320 sweet spot)",
           "max": 12,
           "points": 6,
-          "detail": "$11.39 \u2014 in the $10\u201330 outer band",
+          "detail": "$11.10 \u2014 in the $10\u201330 outer band",
           "available": true
         },
         {
@@ -2361,7 +2361,7 @@
           "label": "52-week position",
           "max": 10,
           "points": 10,
-          "detail": "39.0% below the 52-week high ($18.66)",
+          "detail": "40.5% below the 52-week high ($18.66)",
           "available": true
         },
         {
@@ -2377,7 +2377,7 @@
           "label": "Days to earnings",
           "max": 8,
           "points": 8,
-          "detail": "85 days to earnings (target \u2265 7 for entry)",
+          "detail": "84 days to earnings (target \u2265 7 for entry)",
           "available": true
         },
         {
@@ -2392,8 +2392,8 @@
           "key": "premium",
           "label": "Premium edge (implied vs realized move)",
           "max": 12,
-          "points": 0,
-          "detail": "Implied move \u00b10.0% vs realized avg \u00b13.6% (ratio 0.00\u00d7) \u2014 premium underpays vs the stock's actual earnings moves",
+          "points": 12,
+          "detail": "Implied move \u00b120.1% vs realized avg \u00b13.6% (ratio 5.58\u00d7) \u2014 premium overpays vs history",
           "available": true
         },
         {
@@ -2408,8 +2408,8 @@
           "key": "momentum",
           "label": "Price momentum",
           "max": 6,
-          "points": 1,
-          "detail": "5d +3.5% \u2022 30d -6.6% \u2022 90d -24.1%",
+          "points": 0,
+          "detail": "5d -3.1% \u2022 30d -11.4% \u2022 90d -27.7%",
           "available": true
         },
         {
@@ -2432,8 +2432,8 @@
       "version": 2
     },
     "direction": {
-      "verdict": "aligned",
-      "score": 2,
+      "verdict": "mixed",
+      "score": 1,
       "signals": [
         {
           "key": "analyst",
@@ -2450,8 +2450,8 @@
         {
           "key": "momentum",
           "label": "Momentum",
-          "lean": "flat",
-          "detail": "Price trend is Mixed"
+          "lean": "down",
+          "detail": "Price trend is Bearish"
         },
         {
           "key": "surprises",
@@ -2481,7 +2481,7 @@
           "label": "Catalyst (dated earnings event \u2264 ~30d)",
           "max": 15,
           "points": 0,
-          "detail": "Next earnings ~85 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
+          "detail": "Next earnings ~84 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
           "available": true
         },
         {
@@ -2513,7 +2513,7 @@
           "label": "Liquidity (average daily volume)",
           "max": 10,
           "points": 8,
-          "detail": "Average volume 6,185,276 shares/day \u2014 deep liquidity; getting out is not the problem",
+          "detail": "Average volume 6,258,462 shares/day \u2014 deep liquidity; getting out is not the problem",
           "available": true
         }
       ],
@@ -2530,20 +2530,20 @@
     "name": "Ford Motor Company",
     "sector": "Consumer Cyclical",
     "industry": "Auto Manufacturers",
-    "price": 12.31,
-    "dayLow": 12.1,
-    "dayHigh": 12.36,
+    "price": 11.76,
+    "dayLow": 11.75,
+    "dayHigh": 12.29,
     "wk52Low": 11.05,
     "wk52High": 17.78,
     "pe": -1,
-    "fwdPe": 6.6,
+    "fwdPe": 6.3,
     "eps": -1.98,
     "fwdEps": 1.87,
-    "mktCap": "49.2B",
-    "avgVol": "45.3M",
+    "mktCap": "46.9B",
+    "avgVol": "45.4M",
     "div": 0.6,
-    "divYield": "4.9%",
-    "divYieldPct": 4.9,
+    "divYield": "5.1%",
+    "divYieldPct": 5.1,
     "divYieldSuspect": false,
     "beta": 1.91,
     "shortInt": "0%",
@@ -2585,11 +2585,11 @@
       }
     ],
     "earningsDate": "Feb 10, 2027",
-    "daysToEarnings": 70,
+    "daysToEarnings": 69,
     "lastYearEarnings": {
       "q": "2025-12",
       "eps": 0.13,
-      "revenue": "49.2B",
+      "revenue": "46.9B",
       "reaction": "+/- TBD"
     },
     "prices52w": [
@@ -2626,38 +2626,38 @@
       {
         "ticker": "AMZN",
         "name": "Amazon.com, Inc.",
-        "price": 258.74,
-        "pe": 20.9,
+        "price": 262.96,
+        "pe": 21.3,
         "rating": "Buy",
-        "target": 326.34,
-        "chg": 5.3
+        "target": 326.5,
+        "chg": 7.1
       },
       {
         "ticker": "TSLA",
         "name": "Tesla, Inc.",
-        "price": 413.73,
-        "pe": 454.6,
+        "price": 423.25,
+        "pe": 465.1,
         "rating": "Buy",
         "target": 421.98,
-        "chg": 2.5
+        "chg": 4.8
       },
       {
         "ticker": "HD",
         "name": "Home Depot, Inc. (The)",
-        "price": 355.29,
+        "price": 357.1,
         "pe": 24.7,
         "rating": "Buy",
         "target": 375.34,
-        "chg": 4.1
+        "chg": 4.7
       },
       {
         "ticker": "NKE",
         "name": "Nike, Inc.",
-        "price": 36.27,
-        "pe": 17.4,
+        "price": 35.66,
+        "pe": 17.1,
         "rating": "Hold",
         "target": 36.5,
-        "chg": -7.3
+        "chg": -7.8
       }
     ],
     "description": "Ford Motor Company develops, delivers, and services Ford trucks, sport utility vehicles, commercial vans and cars, and Lincoln luxury vehicles in the United States, Canada, the United Kingdom, Mexico, and internationally. It operates through Ford Blue, Ford Model e, Ford Pro, and Ford Credit segments. The company sells Ford and Lincoln internal combustion engine and hybrid vehicles, electric vehicles, service parts, accessories, and digital services for retail customers; develops EV and digital ",
@@ -2680,26 +2680,26 @@
         16
       ],
       "calls": [
-        4.4,
-        3.49,
-        2.72,
-        1.95,
+        3.85,
+        3.03,
+        2.25,
+        1.48,
+        0.95,
         1.18,
-        1.1,
-        1.33,
-        1.56,
-        1.79
+        1.41,
+        1.64,
+        1.87
       ],
       "puts": [
-        1.94,
-        1.71,
-        1.48,
-        1.25,
-        1.02,
-        1.48,
-        2.25,
-        3.02,
-        3.79
+        1.76,
+        1.53,
+        1.3,
+        1.07,
+        1.08,
+        1.85,
+        2.62,
+        3.4,
+        4.33
       ],
       "expiry": "Feb 23, 2027 (est.)"
     },
@@ -2769,10 +2769,10 @@
       ]
     },
     "momentum": {
-      "day5": 5.7,
-      "day30": 1.7,
-      "day90": -10.0,
-      "trend": "Bullish"
+      "day5": -3.4,
+      "day30": -3.3,
+      "day90": -17.4,
+      "trend": "Bearish"
     },
     "growthMetrics": {
       "revenueGrowth": -2.0,
@@ -2782,10 +2782,10 @@
       "signal": "Declining"
     },
     "impliedVolatility": {
-      "iv": 6.3,
-      "expectedMovePct": 2.7,
-      "expectedMoveDollar": 0.34,
-      "signal": "Low IV"
+      "iv": 40.6,
+      "expectedMovePct": 17.7,
+      "expectedMoveDollar": 2.08,
+      "signal": "Moderate IV"
     },
     "fundamentalsExtra": {
       "profitMargin": -4.2,
@@ -2796,7 +2796,7 @@
       "floatShares": "3.9B",
       "sharesOutstanding": "3.9B",
       "exDivDate": "1794268800",
-      "earningsEstRevision": -194.3
+      "earningsEstRevision": -194.2
     },
     "earningsMove": {
       "avgAbsMovePct": 2.0,
@@ -2807,8 +2807,8 @@
         2.7,
         0.2
       ],
-      "impliedMovePct": 2.7,
-      "edgeRatio": 1.35
+      "impliedMovePct": 17.7,
+      "edgeRatio": 8.85
     },
     "guidance": {
       "flag": "unknown",
@@ -2821,7 +2821,7 @@
       "note": ""
     },
     "score": {
-      "total": 68,
+      "total": 60,
       "grade": "OKAY",
       "partial": false,
       "partialNote": "",
@@ -2830,8 +2830,8 @@
           "key": "price",
           "label": "Price band ($15\u201320 sweet spot)",
           "max": 12,
-          "points": 9,
-          "detail": "$12.31 \u2014 in the $12\u201325 workable band",
+          "points": 6,
+          "detail": "$11.76 \u2014 in the $10\u201330 outer band",
           "available": true
         },
         {
@@ -2847,7 +2847,7 @@
           "label": "52-week position",
           "max": 10,
           "points": 10,
-          "detail": "30.8% below the 52-week high ($17.78)",
+          "detail": "33.9% below the 52-week high ($17.78)",
           "available": true
         },
         {
@@ -2863,7 +2863,7 @@
           "label": "Days to earnings",
           "max": 8,
           "points": 8,
-          "detail": "70 days to earnings (target \u2265 7 for entry)",
+          "detail": "69 days to earnings (target \u2265 7 for entry)",
           "available": true
         },
         {
@@ -2879,7 +2879,7 @@
           "label": "Premium edge (implied vs realized move)",
           "max": 12,
           "points": 12,
-          "detail": "Implied move \u00b12.7% vs realized avg \u00b12.0% (ratio 1.35\u00d7) \u2014 premium overpays vs history",
+          "detail": "Implied move \u00b117.7% vs realized avg \u00b12.0% (ratio 8.85\u00d7) \u2014 premium overpays vs history",
           "available": true
         },
         {
@@ -2894,8 +2894,8 @@
           "key": "momentum",
           "label": "Price momentum",
           "max": 6,
-          "points": 6,
-          "detail": "5d +5.7% \u2022 30d +1.7% \u2022 90d -10.0%",
+          "points": 0,
+          "detail": "5d -3.4% \u2022 30d -3.3% \u2022 90d -17.4%",
           "available": true
         },
         {
@@ -2919,7 +2919,7 @@
     },
     "direction": {
       "verdict": "aligned",
-      "score": 4,
+      "score": 2,
       "signals": [
         {
           "key": "analyst",
@@ -2936,8 +2936,8 @@
         {
           "key": "momentum",
           "label": "Momentum",
-          "lean": "up",
-          "detail": "Price trend is Bullish"
+          "lean": "down",
+          "detail": "Price trend is Bearish"
         },
         {
           "key": "surprises",
@@ -2967,7 +2967,7 @@
           "label": "Catalyst (dated earnings event \u2264 ~30d)",
           "max": 15,
           "points": 0,
-          "detail": "Next earnings ~70 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
+          "detail": "Next earnings ~69 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
           "available": true
         },
         {
@@ -2999,7 +2999,7 @@
           "label": "Liquidity (average daily volume)",
           "max": 10,
           "points": 10,
-          "detail": "Average volume 45,258,518 shares/day \u2014 deep liquidity; getting out is not the problem",
+          "detail": "Average volume 45,429,961 shares/day \u2014 deep liquidity; getting out is not the problem",
           "available": true
         }
       ],
@@ -3016,16 +3016,15 @@
     "name": "AGNC Investment Corp.",
     "sector": "Real Estate",
     "industry": "REIT - Mortgage",
-    "price": 8.01,
-    "pe": 400.5,
+    "price": 7.95,
+    "pe": 397.3,
     "shortInt": "10.6%",
     "shortRatio": 5.0,
     "earningsDate": "2027-01-25",
-    "daysToEarnings": 54,
+    "daysToEarnings": 53,
     "excluded": true,
     "excludedReasons": [
-      "P/E 400.5 above the 50 maximum",
-      "Short interest 10.6% of float above the 10% maximum"
+      "Price $7.95 below the $8 minimum"
     ],
     "earningsMove": {
       "avgAbsMovePct": 2.5,
@@ -3059,7 +3058,7 @@
           "label": "Catalyst (dated earnings event \u2264 ~30d)",
           "max": 15,
           "points": 0,
-          "detail": "Next earnings ~54 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
+          "detail": "Next earnings ~53 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
           "available": true
         },
         {
@@ -3091,7 +3090,7 @@
           "label": "Liquidity (average daily volume)",
           "max": 10,
           "points": 10,
-          "detail": "Average volume 32,537,857 shares/day \u2014 deep liquidity; getting out is not the problem",
+          "detail": "Average volume 33,293,537 shares/day \u2014 deep liquidity; getting out is not the problem",
           "available": true
         }
       ],
@@ -3108,17 +3107,17 @@
     "name": "Rocket Companies, Inc.",
     "sector": "Financial Services",
     "industry": "Mortgage Finance",
-    "price": 14.61,
-    "dayLow": 14.55,
-    "dayHigh": 15.15,
+    "price": 15.67,
+    "dayLow": 15.57,
+    "dayHigh": 16.03,
     "wk52Low": 10.18,
     "wk52High": 24.36,
     "pe": -1,
-    "fwdPe": 22.7,
-    "eps": -0.03,
-    "fwdEps": 0.64,
-    "mktCap": "41.5B",
-    "avgVol": "36.4M",
+    "fwdPe": 24.1,
+    "eps": 0,
+    "fwdEps": 0.65,
+    "mktCap": "44.5B",
+    "avgVol": "37.3M",
     "div": 0,
     "divYield": "0%",
     "divYieldPct": 0.0,
@@ -3163,11 +3162,11 @@
       }
     ],
     "earningsDate": "Feb 22, 2027",
-    "daysToEarnings": 82,
+    "daysToEarnings": 81,
     "lastYearEarnings": {
       "q": "2025-12",
       "eps": 0.11,
-      "revenue": "41.5B",
+      "revenue": "44.5B",
       "reaction": "+/- TBD"
     },
     "prices52w": [
@@ -3197,45 +3196,45 @@
       13.75
     ],
     "risk90d": {
-      "best": 15.4,
+      "best": 16.03,
       "worst": 10.18
     },
     "peers": [
       {
         "ticker": "JPM",
         "name": "JP Morgan Chase & Co.",
-        "price": 322.31,
-        "pe": 13.5,
+        "price": 326.19,
+        "pe": 13.6,
         "rating": "Buy",
-        "target": 373.65,
-        "chg": -5.4
+        "target": 374.12,
+        "chg": -4.2
       },
       {
         "ticker": "BAC",
         "name": "Bank of America Corporation",
-        "price": 48.64,
-        "pe": 11.6,
+        "price": 48.97,
+        "pe": 11.7,
         "rating": "Buy",
-        "target": 62.48,
-        "chg": -1.9
+        "target": 62.11,
+        "chg": -1.2
       },
       {
         "ticker": "GS",
         "name": "Goldman Sachs Group, Inc. (The)",
-        "price": 830.53,
-        "pe": 11.8,
+        "price": 850.59,
+        "pe": 12.2,
         "rating": "Buy",
         "target": 1031.19,
-        "chg": -7.6
+        "chg": -5.4
       },
       {
         "ticker": "MS",
         "name": "Morgan Stanley",
-        "price": 172.13,
-        "pe": 13.7,
+        "price": 176.3,
+        "pe": 14.0,
         "rating": "Buy",
         "target": 211.5,
-        "chg": -7.3
+        "chg": -5.1
       }
     ],
     "description": "Rocket Companies, Inc., a fintech company, engages in the mortgage, real estate, and personal finance businesses in the United States and Canada. It operates in two segments, Direct to Consumer and Partner Network. The company offers Rocket Mortgage, a mortgage lender service; Redfin, a digital real estate brokerage and home search platform; Rocket Close, a digital experience for appraisal management, settlement, and title services; Rocket Money, a finance app that offers a suite of financial we",
@@ -3247,7 +3246,6 @@
     "peerMismatch": "Review RKT vs peers on Finviz and Fidelity research. Compare P/E, margins, and growth rates to identify why this stock may trade at a premium or discount.",
     "options": {
       "strikes": [
-        11,
         12,
         13,
         14,
@@ -3255,29 +3253,30 @@
         16,
         17,
         18,
-        19
+        19,
+        20
       ],
       "calls": [
-        3.92,
-        3.17,
-        2.41,
-        1.66,
-        1.29,
-        1.54,
+        4.05,
+        3.3,
+        2.54,
         1.79,
-        2.03,
-        2.28
+        1.36,
+        1.6,
+        1.85,
+        2.09,
+        2.34
       ],
       "puts": [
-        2.09,
-        1.84,
-        1.6,
-        1.35,
-        1.49,
-        2.25,
-        3.0,
-        3.75,
-        4.51
+        2.18,
+        1.93,
+        1.69,
+        1.44,
+        1.53,
+        2.28,
+        3.04,
+        3.79,
+        4.55
       ],
       "expiry": "Mar 07, 2027 (est.)"
     },
@@ -3359,9 +3358,9 @@
       ]
     },
     "momentum": {
-      "day5": 5.2,
-      "day30": 14.1,
-      "day90": 12.1,
+      "day5": 2.5,
+      "day30": 13.5,
+      "day90": 10.3,
       "trend": "Bullish"
     },
     "growthMetrics": {
@@ -3372,10 +3371,10 @@
       "signal": "Strong"
     },
     "impliedVolatility": {
-      "iv": 0.0,
-      "expectedMovePct": 0.0,
-      "expectedMoveDollar": 0.0,
-      "signal": "Low IV"
+      "iv": 53.5,
+      "expectedMovePct": 25.2,
+      "expectedMoveDollar": 3.95,
+      "signal": "Moderate IV"
     },
     "fundamentalsExtra": {
       "profitMargin": 11.0,
@@ -3386,7 +3385,7 @@
       "floatShares": "719.8M",
       "sharesOutstanding": "1.9B",
       "exDivDate": "1742428800",
-      "earningsEstRevision": -2244.6
+      "earningsEstRevision": 0
     },
     "earningsMove": {
       "avgAbsMovePct": 3.1,
@@ -3397,8 +3396,8 @@
         2.3,
         2.4
       ],
-      "impliedMovePct": 0.0,
-      "edgeRatio": null
+      "impliedMovePct": 25.2,
+      "edgeRatio": 8.13
     },
     "guidance": {
       "flag": "unknown",
@@ -3411,7 +3410,7 @@
       "note": ""
     },
     "score": {
-      "total": 56,
+      "total": 71,
       "grade": "OKAY",
       "partial": false,
       "partialNote": "",
@@ -3420,8 +3419,8 @@
           "key": "price",
           "label": "Price band ($15\u201320 sweet spot)",
           "max": 12,
-          "points": 9,
-          "detail": "$14.61 \u2014 in the $12\u201325 workable band",
+          "points": 12,
+          "detail": "$15.67 \u2014 in the $15\u201320 sweet spot",
           "available": true
         },
         {
@@ -3437,7 +3436,7 @@
           "label": "52-week position",
           "max": 10,
           "points": 10,
-          "detail": "40.0% below the 52-week high ($24.36)",
+          "detail": "35.7% below the 52-week high ($24.36)",
           "available": true
         },
         {
@@ -3453,7 +3452,7 @@
           "label": "Days to earnings",
           "max": 8,
           "points": 8,
-          "detail": "82 days to earnings (target \u2265 7 for entry)",
+          "detail": "81 days to earnings (target \u2265 7 for entry)",
           "available": true
         },
         {
@@ -3468,8 +3467,8 @@
           "key": "premium",
           "label": "Premium edge (implied vs realized move)",
           "max": 12,
-          "points": 0,
-          "detail": "Implied move \u00b10.0% vs realized avg \u00b13.1% (ratio 0.00\u00d7) \u2014 premium underpays vs the stock's actual earnings moves",
+          "points": 12,
+          "detail": "Implied move \u00b125.2% vs realized avg \u00b13.1% (ratio 8.13\u00d7) \u2014 premium overpays vs history",
           "available": true
         },
         {
@@ -3485,7 +3484,7 @@
           "label": "Price momentum",
           "max": 6,
           "points": 6,
-          "detail": "5d +5.2% \u2022 30d +14.1% \u2022 90d +12.1%",
+          "detail": "5d +2.5% \u2022 30d +13.5% \u2022 90d +10.3%",
           "available": true
         },
         {
@@ -3557,7 +3556,7 @@
           "label": "Catalyst (dated earnings event \u2264 ~30d)",
           "max": 15,
           "points": 0,
-          "detail": "Next earnings ~82 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
+          "detail": "Next earnings ~81 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
           "available": true
         },
         {
@@ -3589,7 +3588,7 @@
           "label": "Liquidity (average daily volume)",
           "max": 10,
           "points": 10,
-          "detail": "Average volume 36,393,600 shares/day \u2014 deep liquidity; getting out is not the problem",
+          "detail": "Average volume 37,332,580 shares/day \u2014 deep liquidity; getting out is not the problem",
           "available": true
         }
       ],
@@ -3606,12 +3605,12 @@
     "name": "American Airlines Group Inc.",
     "sector": "Industrials",
     "industry": "Airlines",
-    "price": 12.85,
+    "price": 12.37,
     "pe": -1,
     "shortInt": "12.0%",
     "shortRatio": 1.3,
     "earningsDate": "2027-01-26",
-    "daysToEarnings": 55,
+    "daysToEarnings": 54,
     "excluded": true,
     "excludedReasons": [
       "Short interest 12.0% of float above the 10% maximum"
@@ -3648,7 +3647,7 @@
           "label": "Catalyst (dated earnings event \u2264 ~30d)",
           "max": 15,
           "points": 0,
-          "detail": "Next earnings ~55 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
+          "detail": "Next earnings ~54 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
           "available": true
         },
         {
@@ -3680,7 +3679,7 @@
           "label": "Liquidity (average daily volume)",
           "max": 10,
           "points": 10,
-          "detail": "Average volume 63,750,832 shares/day \u2014 deep liquidity; getting out is not the problem",
+          "detail": "Average volume 64,229,980 shares/day \u2014 deep liquidity; getting out is not the problem",
           "available": true
         }
       ],
@@ -3698,17 +3697,17 @@
     "name": "DraftKings Inc.",
     "sector": "Consumer Cyclical",
     "industry": "Gambling",
-    "price": 17.83,
-    "dayLow": 17.44,
-    "dayHigh": 17.93,
+    "price": 17.45,
+    "dayLow": 17.29,
+    "dayHigh": 17.69,
     "wk52Low": 15.43,
     "wk52High": 36.98,
     "pe": -1,
-    "fwdPe": 13.6,
-    "eps": -0.78,
+    "fwdPe": 13.3,
+    "eps": -0.77,
     "fwdEps": 1.31,
-    "mktCap": "8.9B",
-    "avgVol": "15.0M",
+    "mktCap": "8.7B",
+    "avgVol": "15.1M",
     "div": 0,
     "divYield": "0%",
     "divYieldPct": 0.0,
@@ -3753,11 +3752,11 @@
       }
     ],
     "earningsDate": "Feb 11, 2027",
-    "daysToEarnings": 71,
+    "daysToEarnings": 70,
     "lastYearEarnings": {
       "q": "2025-12",
       "eps": 0.36,
-      "revenue": "8.9B",
+      "revenue": "8.7B",
       "reaction": "+/- TBD"
     },
     "prices52w": [
@@ -3794,38 +3793,38 @@
       {
         "ticker": "AMZN",
         "name": "Amazon.com, Inc.",
-        "price": 258.74,
-        "pe": 20.9,
+        "price": 263.02,
+        "pe": 21.3,
         "rating": "Buy",
-        "target": 326.34,
-        "chg": 5.3
+        "target": 326.5,
+        "chg": 7.1
       },
       {
         "ticker": "TSLA",
         "name": "Tesla, Inc.",
-        "price": 413.73,
-        "pe": 454.6,
+        "price": 423.21,
+        "pe": 465.1,
         "rating": "Buy",
         "target": 421.98,
-        "chg": 2.5
+        "chg": 4.8
       },
       {
         "ticker": "HD",
         "name": "Home Depot, Inc. (The)",
-        "price": 355.29,
+        "price": 357.0,
         "pe": 24.7,
         "rating": "Buy",
         "target": 375.34,
-        "chg": 4.1
+        "chg": 4.7
       },
       {
         "ticker": "NKE",
         "name": "Nike, Inc.",
-        "price": 36.27,
-        "pe": 17.4,
+        "price": 35.66,
+        "pe": 17.1,
         "rating": "Hold",
         "target": 36.5,
-        "chg": -7.3
+        "chg": -7.8
       }
     ],
     "description": "DraftKings Inc. operates as a digital sports entertainment and gaming company in the United States and internationally. The company offers online and retail sports betting, daily fantasy sports, digital lottery couriers, prediction markets, and other products, as well as retails sportsbooks. It also provides iGaming, or online casino products, which includes blackjack, roulette, baccarat and slot machines. In addition, the company engages in the design and development of sports betting and casin",
@@ -3837,6 +3836,7 @@
     "peerMismatch": "Review DKNG vs peers on Finviz and Fidelity research. Compare P/E, margins, and growth rates to identify why this stock may trade at a premium or discount.",
     "options": {
       "strikes": [
+        13,
         14,
         15,
         16,
@@ -3844,30 +3844,29 @@
         18,
         19,
         20,
-        21,
-        22
+        21
       ],
       "calls": [
-        4.32,
-        3.55,
-        2.78,
-        2.01,
-        1.42,
-        1.65,
-        1.88,
-        2.11,
-        2.34
+        4.76,
+        3.99,
+        3.23,
+        2.46,
+        1.69,
+        1.47,
+        1.7,
+        1.93,
+        2.16
       ],
       "puts": [
-        2.26,
-        2.03,
-        1.8,
-        1.57,
-        1.51,
-        2.28,
-        3.04,
-        3.81,
-        4.58
+        2.36,
+        2.13,
+        1.9,
+        1.67,
+        1.44,
+        1.76,
+        2.53,
+        3.3,
+        4.07
       ],
       "expiry": "Feb 24, 2027 (est.)"
     },
@@ -3949,10 +3948,10 @@
       ]
     },
     "momentum": {
-      "day5": 13.1,
-      "day30": -14.7,
-      "day90": -23.9,
-      "trend": "Mixed"
+      "day5": -1.1,
+      "day30": -20.4,
+      "day90": -27.9,
+      "trend": "Bearish"
     },
     "growthMetrics": {
       "revenueGrowth": 16.2,
@@ -3962,10 +3961,10 @@
       "signal": "Strong"
     },
     "impliedVolatility": {
-      "iv": 3.1,
-      "expectedMovePct": 1.4,
-      "expectedMoveDollar": 0.25,
-      "signal": "Low IV"
+      "iv": 56.1,
+      "expectedMovePct": 24.5,
+      "expectedMoveDollar": 4.28,
+      "signal": "Moderate IV"
     },
     "fundamentalsExtra": {
       "profitMargin": -5.9,
@@ -3976,7 +3975,7 @@
       "floatShares": "455.3M",
       "sharesOutstanding": "498.3M",
       "exDivDate": "N/A",
-      "earningsEstRevision": -267.7
+      "earningsEstRevision": -269.9
     },
     "earningsMove": {
       "avgAbsMovePct": 2.5,
@@ -3987,8 +3986,8 @@
         0.1,
         1.2
       ],
-      "impliedMovePct": 1.4,
-      "edgeRatio": 0.56
+      "impliedMovePct": 24.5,
+      "edgeRatio": 9.8
     },
     "guidance": {
       "flag": "unknown",
@@ -4001,7 +4000,7 @@
       "note": ""
     },
     "score": {
-      "total": 50,
+      "total": 61,
       "grade": "OKAY",
       "partial": false,
       "partialNote": "",
@@ -4011,7 +4010,7 @@
           "label": "Price band ($15\u201320 sweet spot)",
           "max": 12,
           "points": 12,
-          "detail": "$17.83 \u2014 in the $15\u201320 sweet spot",
+          "detail": "$17.45 \u2014 in the $15\u201320 sweet spot",
           "available": true
         },
         {
@@ -4027,7 +4026,7 @@
           "label": "52-week position",
           "max": 10,
           "points": 10,
-          "detail": "51.8% below the 52-week high ($36.98)",
+          "detail": "52.8% below the 52-week high ($36.98)",
           "available": true
         },
         {
@@ -4043,7 +4042,7 @@
           "label": "Days to earnings",
           "max": 8,
           "points": 8,
-          "detail": "71 days to earnings (target \u2265 7 for entry)",
+          "detail": "70 days to earnings (target \u2265 7 for entry)",
           "available": true
         },
         {
@@ -4058,8 +4057,8 @@
           "key": "premium",
           "label": "Premium edge (implied vs realized move)",
           "max": 12,
-          "points": 0,
-          "detail": "Implied move \u00b11.4% vs realized avg \u00b12.5% (ratio 0.56\u00d7) \u2014 premium underpays vs the stock's actual earnings moves",
+          "points": 12,
+          "detail": "Implied move \u00b124.5% vs realized avg \u00b12.5% (ratio 9.80\u00d7) \u2014 premium overpays vs history",
           "available": true
         },
         {
@@ -4074,8 +4073,8 @@
           "key": "momentum",
           "label": "Price momentum",
           "max": 6,
-          "points": 1,
-          "detail": "5d +13.1% \u2022 30d -14.7% \u2022 90d -23.9%",
+          "points": 0,
+          "detail": "5d -1.1% \u2022 30d -20.4% \u2022 90d -27.9%",
           "available": true
         },
         {
@@ -4099,7 +4098,7 @@
     },
     "direction": {
       "verdict": "mixed",
-      "score": 1,
+      "score": 0,
       "signals": [
         {
           "key": "analyst",
@@ -4116,8 +4115,8 @@
         {
           "key": "momentum",
           "label": "Momentum",
-          "lean": "flat",
-          "detail": "Price trend is Mixed"
+          "lean": "down",
+          "detail": "Price trend is Bearish"
         },
         {
           "key": "surprises",
@@ -4147,7 +4146,7 @@
           "label": "Catalyst (dated earnings event \u2264 ~30d)",
           "max": 15,
           "points": 0,
-          "detail": "Next earnings ~71 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
+          "detail": "Next earnings ~70 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
           "available": true
         },
         {
@@ -4179,7 +4178,7 @@
           "label": "Liquidity (average daily volume)",
           "max": 10,
           "points": 8,
-          "detail": "Average volume 15,010,496 shares/day \u2014 deep liquidity; getting out is not the problem",
+          "detail": "Average volume 15,052,974 shares/day \u2014 deep liquidity; getting out is not the problem",
           "available": true
         }
       ],
@@ -4196,20 +4195,20 @@
     "name": "KeyCorp",
     "sector": "Financial Services",
     "industry": "Banks - Regional",
-    "price": 20.34,
-    "dayLow": 20.3,
-    "dayHigh": 20.59,
-    "wk52Low": 18.26,
+    "price": 20.02,
+    "dayLow": 19.92,
+    "dayHigh": 20.23,
+    "wk52Low": 18.27,
     "wk52High": 24.07,
     "pe": 11.2,
-    "fwdPe": 9.3,
-    "eps": 1.82,
+    "fwdPe": 9.2,
+    "eps": 1.78,
     "fwdEps": 2.18,
-    "mktCap": "21.5B",
-    "avgVol": "15.6M",
+    "mktCap": "21.1B",
+    "avgVol": "15.8M",
     "div": 0.82,
-    "divYield": "4.0%",
-    "divYieldPct": 4.0,
+    "divYield": "4.1%",
+    "divYieldPct": 4.1,
     "divYieldSuspect": false,
     "beta": 1.07,
     "shortInt": "0%",
@@ -4251,79 +4250,79 @@
       }
     ],
     "earningsDate": "Jan 20, 2027",
-    "daysToEarnings": 49,
+    "daysToEarnings": 48,
     "lastYearEarnings": {
       "q": "2025-12",
       "eps": 0.41,
-      "revenue": "21.5B",
+      "revenue": "21.1B",
       "reaction": "+/- TBD"
     },
     "prices52w": [
-      18.7,
-      20.38,
-      20.38,
-      20.56,
-      20.9,
-      21.56,
-      19.48,
-      19.04,
-      20.08,
-      21.38,
-      21.19,
-      21.15,
-      21.55,
-      22.38,
-      22.8,
-      22.44,
-      22.51,
-      21.66,
-      22.18,
-      20.81,
-      19.97,
-      21.08,
-      20.85,
-      19.45
+      18.52,
+      20.17,
+      20.17,
+      20.35,
+      20.69,
+      21.34,
+      19.28,
+      18.85,
+      19.87,
+      21.17,
+      20.97,
+      20.93,
+      21.34,
+      22.15,
+      22.57,
+      22.21,
+      22.29,
+      21.44,
+      21.96,
+      20.6,
+      19.77,
+      20.87,
+      20.64,
+      19.25
     ],
     "risk90d": {
-      "best": 22.35,
-      "worst": 19.39
+      "best": 22.12,
+      "worst": 19.19
     },
     "peers": [
       {
         "ticker": "JPM",
         "name": "JP Morgan Chase & Co.",
-        "price": 322.31,
-        "pe": 13.5,
+        "price": 326.23,
+        "pe": 13.6,
         "rating": "Buy",
-        "target": 373.65,
-        "chg": -5.4
+        "target": 374.12,
+        "chg": -4.2
       },
       {
         "ticker": "BAC",
         "name": "Bank of America Corporation",
-        "price": 48.64,
-        "pe": 11.6,
+        "price": 48.97,
+        "pe": 11.7,
         "rating": "Buy",
-        "target": 62.48,
-        "chg": -1.9
+        "target": 62.11,
+        "chg": -1.2
       },
       {
         "ticker": "GS",
         "name": "Goldman Sachs Group, Inc. (The)",
-        "price": 830.53,
-        "pe": 11.8,
+        "price": 850.59,
+        "pe": 12.2,
         "rating": "Buy",
         "target": 1031.19,
-        "chg": -7.6
+        "chg": -5.4
       },
       {
         "ticker": "MS",
         "name": "Morgan Stanley",
-        "price": 172.13,
-        "pe": 13.7,
+        "price": 176.34,
+        "pe": 14.0,
         "rating": "Buy",
         "target": 211.5,
-        "chg": -7.3
+        "chg": -5.1
       }
     ],
     "description": "KeyCorp operates as the holding company for KeyBank National Association that provides various retail and commercial banking products and services in the United States. It operates in two segments, Consumer Bank and Commercial Bank. The company offers various deposits and investment products; personal finance and financial wellness, lending, student loan refinancing, mortgage and home equity, credit card, treasury, and business advisory; commercial leasing, investment management, consumer financ",
@@ -4346,26 +4345,26 @@
         30.0
       ],
       "calls": [
-        10.48,
-        7.98,
-        5.63,
-        3.63,
-        1.62,
-        1.78,
-        2.28,
-        2.78,
-        3.28
+        10.15,
+        7.65,
+        5.35,
+        3.34,
+        1.34,
+        1.81,
+        2.31,
+        2.8,
+        3.29
       ],
       "puts": [
-        3.41,
-        2.92,
-        2.42,
-        1.92,
-        1.42,
-        3.08,
-        5.08,
-        7.3,
-        9.8
+        3.3,
+        2.81,
+        2.31,
+        1.82,
+        1.32,
+        3.31,
+        5.31,
+        7.61,
+        10.11
       ],
       "expiry": "Feb 02, 2027 (est.)"
     },
@@ -4447,9 +4446,9 @@
       ]
     },
     "momentum": {
-      "day5": 2.6,
-      "day30": -3.7,
-      "day90": -4.1,
+      "day5": 0.0,
+      "day30": -4.7,
+      "day90": -8.6,
       "trend": "Mixed"
     },
     "growthMetrics": {
@@ -4460,10 +4459,10 @@
       "signal": "Growing"
     },
     "impliedVolatility": {
-      "iv": 0.0,
-      "expectedMovePct": 0.0,
-      "expectedMoveDollar": 0.0,
-      "signal": "Low IV"
+      "iv": 34.3,
+      "expectedMovePct": 12.4,
+      "expectedMoveDollar": 2.49,
+      "signal": "Moderate IV"
     },
     "fundamentalsExtra": {
       "profitMargin": 28.0,
@@ -4474,7 +4473,7 @@
       "floatShares": "1.1B",
       "sharesOutstanding": "1.1B",
       "exDivDate": "1796083200",
-      "earningsEstRevision": 19.5
+      "earningsEstRevision": 22.2
     },
     "earningsMove": {
       "avgAbsMovePct": 1.7,
@@ -4485,8 +4484,8 @@
         0.4,
         0.3
       ],
-      "impliedMovePct": 0.0,
-      "edgeRatio": null
+      "impliedMovePct": 12.4,
+      "edgeRatio": 7.29
     },
     "guidance": {
       "flag": "unknown",
@@ -4495,12 +4494,12 @@
     "dividendFlags": {
       "paysDividend": true,
       "exDivDate": "2026-12-01",
-      "exDivInWindow": true,
-      "note": "Ex-dividend date 2026-12-01 falls inside the covered-call holding window \u2014 an in-the-money short call is likely to be exercised early (the day before the ex-date). Plan strike/expiry around it."
+      "exDivInWindow": false,
+      "note": ""
     },
     "score": {
-      "total": 68,
-      "grade": "OKAY",
+      "total": 80,
+      "grade": "STRONG",
       "partial": false,
       "partialNote": "",
       "components": [
@@ -4509,7 +4508,7 @@
           "label": "Price band ($15\u201320 sweet spot)",
           "max": 12,
           "points": 9,
-          "detail": "$20.34 \u2014 in the $12\u201325 workable band",
+          "detail": "$20.02 \u2014 in the $12\u201325 workable band",
           "available": true
         },
         {
@@ -4525,7 +4524,7 @@
           "label": "52-week position",
           "max": 10,
           "points": 6,
-          "detail": "15.5% below the 52-week high ($24.07)",
+          "detail": "16.8% below the 52-week high ($24.07)",
           "available": true
         },
         {
@@ -4541,7 +4540,7 @@
           "label": "Days to earnings",
           "max": 8,
           "points": 8,
-          "detail": "49 days to earnings (target \u2265 7 for entry)",
+          "detail": "48 days to earnings (target \u2265 7 for entry)",
           "available": true
         },
         {
@@ -4556,8 +4555,8 @@
           "key": "premium",
           "label": "Premium edge (implied vs realized move)",
           "max": 12,
-          "points": 0,
-          "detail": "Implied move \u00b10.0% vs realized avg \u00b11.7% (ratio 0.00\u00d7) \u2014 premium underpays vs the stock's actual earnings moves",
+          "points": 12,
+          "detail": "Implied move \u00b112.4% vs realized avg \u00b11.7% (ratio 7.29\u00d7) \u2014 premium overpays vs history",
           "available": true
         },
         {
@@ -4573,7 +4572,7 @@
           "label": "Price momentum",
           "max": 6,
           "points": 1,
-          "detail": "5d +2.6% \u2022 30d -3.7% \u2022 90d -4.1%",
+          "detail": "5d +0.0% \u2022 30d -4.7% \u2022 90d -8.6%",
           "available": true
         },
         {
@@ -4645,7 +4644,7 @@
           "label": "Catalyst (dated earnings event \u2264 ~30d)",
           "max": 15,
           "points": 0,
-          "detail": "Next earnings ~49 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
+          "detail": "Next earnings ~48 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
           "available": true
         },
         {
@@ -4677,7 +4676,7 @@
           "label": "Liquidity (average daily volume)",
           "max": 10,
           "points": 8,
-          "detail": "Average volume 15,560,289 shares/day \u2014 deep liquidity; getting out is not the problem",
+          "detail": "Average volume 15,778,345 shares/day \u2014 deep liquidity; getting out is not the problem",
           "available": true
         }
       ],
@@ -4694,20 +4693,20 @@
     "name": "Annaly Capital Management, Inc.",
     "sector": "Real Estate",
     "industry": "REIT - Mortgage",
-    "price": 17.56,
-    "dayLow": 17.41,
-    "dayHigh": 17.83,
+    "price": 17.7,
+    "dayLow": 17.68,
+    "dayHigh": 17.87,
     "wk52Low": 16.52,
     "wk52High": 24.52,
-    "pe": 12.2,
-    "fwdPe": 5.6,
+    "pe": 12.3,
+    "fwdPe": 5.7,
     "eps": 1.44,
-    "fwdEps": 3.11,
-    "mktCap": "13.8B",
-    "avgVol": "13.1M",
+    "fwdEps": 3.12,
+    "mktCap": "13.9B",
+    "avgVol": "13.4M",
     "div": 3.0,
-    "divYield": "17.1%",
-    "divYieldPct": 17.1,
+    "divYield": "16.9%",
+    "divYieldPct": 16.9,
     "divYieldSuspect": false,
     "beta": 1.31,
     "shortInt": "0%",
@@ -4749,11 +4748,11 @@
       }
     ],
     "earningsDate": "Jan 27, 2027",
-    "daysToEarnings": 56,
+    "daysToEarnings": 55,
     "lastYearEarnings": {
       "q": "2025-12",
       "eps": 0.74,
-      "revenue": "13.8B",
+      "revenue": "13.9B",
       "reaction": "+/- TBD"
     },
     "prices52w": [
@@ -4783,45 +4782,45 @@
       16.83
     ],
     "risk90d": {
-      "best": 22.13,
+      "best": 22.1,
       "worst": 16.52
     },
     "peers": [
       {
         "ticker": "AMT",
         "name": "American Tower Corporation (REI",
-        "price": 184.57,
-        "pe": 26.0,
+        "price": 182.74,
+        "pe": 26.1,
         "rating": "Buy",
         "target": 216.12,
-        "chg": -2.0
+        "chg": -3.0
       },
       {
         "ticker": "PLD",
         "name": "Prologis, Inc.",
-        "price": 126.68,
+        "price": 128.18,
         "pe": 27.9,
-        "rating": "Buy",
+        "rating": "Hold",
         "target": 152.07,
-        "chg": -2.3
+        "chg": -1.1
       },
       {
         "ticker": "CCI",
         "name": "Crown Castle Inc.",
-        "price": 85.07,
-        "pe": 34.2,
+        "price": 83.94,
+        "pe": 34.1,
         "rating": "Buy",
         "target": 93.61,
-        "chg": -2.3
+        "chg": -3.6
       },
       {
         "ticker": "EQIX",
         "name": "Equinix, Inc.",
-        "price": 983.3,
-        "pe": 59.1,
+        "price": 1020.22,
+        "pe": 61.3,
         "rating": "Buy",
         "target": 1234.88,
-        "chg": -0.5
+        "chg": 3.2
       }
     ],
     "description": "Annaly Capital Management, Inc., a diversified capital manager, engages in the residential mortgage finance business. The company invests in agency mortgage-backed securities collateralized by residential mortgages; non-agency residential whole loans and securitized products within the residential and commercial markets; mortgage servicing rights; agency commercial mortgage-backed securities; to-be-announced forward contracts; residential mortgage-backed securities; residential mortgage loans; a",
@@ -4844,37 +4843,43 @@
         22
       ],
       "calls": [
-        4.04,
-        3.25,
-        2.46,
-        1.67,
-        1.32,
-        1.53,
-        1.74,
-        1.95,
-        2.16
+        4.16,
+        3.37,
+        2.58,
+        1.79,
+        1.29,
+        1.5,
+        1.71,
+        1.92,
+        2.13
       ],
       "puts": [
-        1.98,
-        1.77,
-        1.56,
-        1.35,
-        1.58,
-        2.37,
-        3.16,
-        3.95,
-        4.74
+        2.0,
+        1.79,
+        1.59,
+        1.38,
+        1.47,
+        2.26,
+        3.05,
+        3.84,
+        4.63
       ],
       "expiry": "Feb 09, 2027 (est.)"
     },
     "news": [],
     "insiderActivity": {
-      "buys": 1,
-      "sells": 5,
-      "buyValue": "940.0K",
-      "sellValue": "4.2M",
+      "buys": 2,
+      "sells": 4,
+      "buyValue": "1.8M",
+      "sellValue": "3.5M",
       "netSignal": "Bearish",
       "recent": [
+        {
+          "name": "WEDE SCOTT",
+          "type": "Buy",
+          "shares": 50000,
+          "value": 875000.0
+        },
         {
           "name": "WEDE SCOTT",
           "type": "Buy",
@@ -4898,12 +4903,6 @@
           "type": "Sell",
           "shares": 16537,
           "value": 371752.0
-        },
-        {
-          "name": "FINKELSTEIN DAVID L",
-          "type": "Sell",
-          "shares": 50000,
-          "value": 1144000.0
         }
       ]
     },
@@ -4957,10 +4956,10 @@
       ]
     },
     "momentum": {
-      "day5": 2.5,
-      "day30": -3.7,
-      "day90": -19.4,
-      "trend": "Mixed"
+      "day5": -0.9,
+      "day30": -2.9,
+      "day90": -19.5,
+      "trend": "Bearish"
     },
     "growthMetrics": {
       "revenueGrowth": null,
@@ -4970,10 +4969,10 @@
       "signal": "Unknown"
     },
     "impliedVolatility": {
-      "iv": 0.0,
-      "expectedMovePct": 0.0,
-      "expectedMoveDollar": 0.0,
-      "signal": "Low IV"
+      "iv": 37.1,
+      "expectedMovePct": 14.4,
+      "expectedMoveDollar": 2.55,
+      "signal": "Moderate IV"
     },
     "fundamentalsExtra": {
       "profitMargin": 80.3,
@@ -4984,7 +4983,7 @@
       "floatShares": "786.5M",
       "sharesOutstanding": "787.9M",
       "exDivDate": "1790726400",
-      "earningsEstRevision": 116.2
+      "earningsEstRevision": 116.9
     },
     "earningsMove": {
       "avgAbsMovePct": 3.3,
@@ -4995,8 +4994,8 @@
         4.1,
         8.0
       ],
-      "impliedMovePct": 0.0,
-      "edgeRatio": null
+      "impliedMovePct": 14.4,
+      "edgeRatio": 4.36
     },
     "guidance": {
       "flag": "unknown",
@@ -5009,8 +5008,8 @@
       "note": ""
     },
     "score": {
-      "total": 71,
-      "grade": "OKAY",
+      "total": 82,
+      "grade": "STRONG",
       "partial": true,
       "partialNote": "Partial data \u2014 not measured: Revenue growth. Score rescaled over the 96 measurable points.",
       "components": [
@@ -5019,7 +5018,7 @@
           "label": "Price band ($15\u201320 sweet spot)",
           "max": 12,
           "points": 12,
-          "detail": "$17.56 \u2014 in the $15\u201320 sweet spot",
+          "detail": "$17.70 \u2014 in the $15\u201320 sweet spot",
           "available": true
         },
         {
@@ -5027,7 +5026,7 @@
           "label": "P/E valuation",
           "max": 12,
           "points": 12,
-          "detail": "P/E 12.2 (threshold < 50, S&P avg ~16)",
+          "detail": "P/E 12.3 (threshold < 50, S&P avg ~16)",
           "available": true
         },
         {
@@ -5035,7 +5034,7 @@
           "label": "52-week position",
           "max": 10,
           "points": 8,
-          "detail": "28.4% below the 52-week high ($24.52)",
+          "detail": "27.8% below the 52-week high ($24.52)",
           "available": true
         },
         {
@@ -5051,7 +5050,7 @@
           "label": "Days to earnings",
           "max": 8,
           "points": 8,
-          "detail": "56 days to earnings (target \u2265 7 for entry)",
+          "detail": "55 days to earnings (target \u2265 7 for entry)",
           "available": true
         },
         {
@@ -5066,8 +5065,8 @@
           "key": "premium",
           "label": "Premium edge (implied vs realized move)",
           "max": 12,
-          "points": 0,
-          "detail": "Implied move \u00b10.0% vs realized avg \u00b13.3% (ratio 0.00\u00d7) \u2014 premium underpays vs the stock's actual earnings moves",
+          "points": 12,
+          "detail": "Implied move \u00b114.4% vs realized avg \u00b13.3% (ratio 4.36\u00d7) \u2014 premium overpays vs history",
           "available": true
         },
         {
@@ -5082,8 +5081,8 @@
           "key": "momentum",
           "label": "Price momentum",
           "max": 6,
-          "points": 1,
-          "detail": "5d +2.5% \u2022 30d -3.7% \u2022 90d -19.4%",
+          "points": 0,
+          "detail": "5d -0.9% \u2022 30d -2.9% \u2022 90d -19.5%",
           "available": true
         },
         {
@@ -5107,7 +5106,7 @@
     },
     "direction": {
       "verdict": "mixed",
-      "score": 1,
+      "score": 0,
       "signals": [
         {
           "key": "analyst",
@@ -5124,8 +5123,8 @@
         {
           "key": "momentum",
           "label": "Momentum",
-          "lean": "flat",
-          "detail": "Price trend is Mixed"
+          "lean": "down",
+          "detail": "Price trend is Bearish"
         },
         {
           "key": "surprises",
@@ -5155,7 +5154,7 @@
           "label": "Catalyst (dated earnings event \u2264 ~30d)",
           "max": 15,
           "points": 0,
-          "detail": "Next earnings ~56 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
+          "detail": "Next earnings ~55 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
           "available": true
         },
         {
@@ -5187,7 +5186,7 @@
           "label": "Liquidity (average daily volume)",
           "max": 10,
           "points": 8,
-          "detail": "Average volume 13,082,304 shares/day \u2014 deep liquidity; getting out is not the problem",
+          "detail": "Average volume 13,359,585 shares/day \u2014 deep liquidity; getting out is not the problem",
           "available": true
         }
       ],
@@ -5204,17 +5203,17 @@
     "name": "Nu Holdings Ltd.",
     "sector": "Financial Services",
     "industry": "Banks - Regional",
-    "price": 12.97,
-    "dayLow": 12.84,
-    "dayHigh": 13.06,
+    "price": 12.65,
+    "dayLow": 12.59,
+    "dayHigh": 12.84,
     "wk52Low": 11.2,
     "wk52High": 18.98,
-    "pe": 16.2,
-    "fwdPe": 12.1,
-    "eps": 0.8,
+    "pe": 16.0,
+    "fwdPe": 11.8,
+    "eps": 0.79,
     "fwdEps": 1.07,
-    "mktCap": "62.8B",
-    "avgVol": "79.8M",
+    "mktCap": "61.2B",
+    "avgVol": "79.0M",
     "div": 0,
     "divYield": "0%",
     "divYieldPct": 0.0,
@@ -5224,7 +5223,7 @@
     "shortRatio": 1.8,
     "targets": {
       "low": 11.0,
-      "avg": 17.23,
+      "avg": 17.19,
       "high": 23.0
     },
     "analystRatings": {
@@ -5259,11 +5258,11 @@
       }
     ],
     "earningsDate": "Feb 24, 2027",
-    "daysToEarnings": 84,
+    "daysToEarnings": 83,
     "lastYearEarnings": {
       "q": "2025-12",
       "eps": 0.18,
-      "revenue": "62.8B",
+      "revenue": "61.2B",
       "reaction": "+/- TBD"
     },
     "prices52w": [
@@ -5300,38 +5299,38 @@
       {
         "ticker": "JPM",
         "name": "JP Morgan Chase & Co.",
-        "price": 322.31,
-        "pe": 13.5,
+        "price": 326.19,
+        "pe": 13.6,
         "rating": "Buy",
-        "target": 373.65,
-        "chg": -5.4
+        "target": 374.12,
+        "chg": -4.2
       },
       {
         "ticker": "BAC",
         "name": "Bank of America Corporation",
-        "price": 48.64,
-        "pe": 11.6,
+        "price": 48.96,
+        "pe": 11.7,
         "rating": "Buy",
-        "target": 62.48,
-        "chg": -1.9
+        "target": 62.11,
+        "chg": -1.2
       },
       {
         "ticker": "GS",
         "name": "Goldman Sachs Group, Inc. (The)",
-        "price": 830.53,
-        "pe": 11.8,
+        "price": 850.19,
+        "pe": 12.2,
         "rating": "Buy",
         "target": 1031.19,
-        "chg": -7.6
+        "chg": -5.4
       },
       {
         "ticker": "MS",
         "name": "Morgan Stanley",
-        "price": 172.13,
-        "pe": 13.7,
+        "price": 176.31,
+        "pe": 14.0,
         "rating": "Buy",
         "target": 211.5,
-        "chg": -7.3
+        "chg": -5.1
       }
     ],
     "description": "Nu Holdings Ltd. provides digital banking platform in Brazil, Mexico, Colombia, the Cayman Islands, and the United States. The company provides spending solutions comprising Nu credit and prepaid card, a digitally enabled card that acts as a credit and a prepaid card; Nubank+ Tier, an evolution of the Nu experience; Ultraviolet credit and prepaid card, a premium metal credit card; mobile payment solutions for NuAccount customers to make and receive transfers, pay bills, and make everyday purchas",
@@ -5354,26 +5353,26 @@
         17
       ],
       "calls": [
-        4.08,
-        3.31,
-        2.56,
-        1.8,
-        1.08,
-        1.33,
-        1.58,
-        1.83,
-        2.08
+        3.79,
+        3.04,
+        2.29,
+        1.53,
+        1.13,
+        1.38,
+        1.62,
+        1.87,
+        2.12
       ],
       "puts": [
+        1.95,
+        1.7,
+        1.45,
+        1.2,
+        1.31,
         2.06,
-        1.81,
-        1.57,
-        1.32,
-        1.1,
-        1.85,
-        2.6,
-        3.35,
-        4.14
+        2.81,
+        3.56,
+        4.45
       ],
       "expiry": "Mar 09, 2027 (est.)"
     },
@@ -5382,9 +5381,15 @@
       "buys": 0,
       "sells": 5,
       "buyValue": "0",
-      "sellValue": "6.8M",
+      "sellValue": "9.2M",
       "netSignal": "Bearish",
       "recent": [
+        {
+          "name": "JUNQUERIA CRISTINA HELENA ZING",
+          "type": "Sell",
+          "shares": 250000,
+          "value": 3240000
+        },
         {
           "name": "JUNQUERIA CRISTINA HELENA ZING",
           "type": "Sell",
@@ -5405,12 +5410,6 @@
         },
         {
           "name": "JUNQUERIA CRISTINA HELENA ZING",
-          "type": "Sell",
-          "shares": 50000,
-          "value": 790000
-        },
-        {
-          "name": "JUNQUEIRA CRISTINA ELENA ZINGA",
           "type": "Sell",
           "shares": 50000,
           "value": 790000
@@ -5467,9 +5466,9 @@
       ]
     },
     "momentum": {
-      "day5": 9.9,
-      "day30": 11.7,
-      "day90": -10.3,
+      "day5": 2.3,
+      "day30": 9.0,
+      "day90": -19.3,
       "trend": "Bullish"
     },
     "growthMetrics": {
@@ -5480,10 +5479,10 @@
       "signal": "Strong"
     },
     "impliedVolatility": {
-      "iv": 1.6,
-      "expectedMovePct": 0.8,
-      "expectedMoveDollar": 0.1,
-      "signal": "Low IV"
+      "iv": 52.3,
+      "expectedMovePct": 25.0,
+      "expectedMoveDollar": 3.16,
+      "signal": "Moderate IV"
     },
     "fundamentalsExtra": {
       "profitMargin": 43.0,
@@ -5494,7 +5493,7 @@
       "floatShares": "3.7B",
       "sharesOutstanding": "3.8B",
       "exDivDate": "N/A",
-      "earningsEstRevision": 33.6
+      "earningsEstRevision": 35.3
     },
     "earningsMove": {
       "avgAbsMovePct": 4.3,
@@ -5505,8 +5504,8 @@
         2.0,
         7.6
       ],
-      "impliedMovePct": 0.8,
-      "edgeRatio": 0.19
+      "impliedMovePct": 25.0,
+      "edgeRatio": 5.81
     },
     "guidance": {
       "flag": "unknown",
@@ -5519,8 +5518,8 @@
       "note": ""
     },
     "score": {
-      "total": 70,
-      "grade": "OKAY",
+      "total": 82,
+      "grade": "STRONG",
       "partial": false,
       "partialNote": "",
       "components": [
@@ -5529,7 +5528,7 @@
           "label": "Price band ($15\u201320 sweet spot)",
           "max": 12,
           "points": 9,
-          "detail": "$12.97 \u2014 in the $12\u201325 workable band",
+          "detail": "$12.65 \u2014 in the $12\u201325 workable band",
           "available": true
         },
         {
@@ -5537,7 +5536,7 @@
           "label": "P/E valuation",
           "max": 12,
           "points": 9,
-          "detail": "P/E 16.2 (threshold < 50, S&P avg ~16)",
+          "detail": "P/E 16.0 (threshold < 50, S&P avg ~16)",
           "available": true
         },
         {
@@ -5545,7 +5544,7 @@
           "label": "52-week position",
           "max": 10,
           "points": 10,
-          "detail": "31.7% below the 52-week high ($18.98)",
+          "detail": "33.4% below the 52-week high ($18.98)",
           "available": true
         },
         {
@@ -5561,7 +5560,7 @@
           "label": "Days to earnings",
           "max": 8,
           "points": 8,
-          "detail": "84 days to earnings (target \u2265 7 for entry)",
+          "detail": "83 days to earnings (target \u2265 7 for entry)",
           "available": true
         },
         {
@@ -5576,8 +5575,8 @@
           "key": "premium",
           "label": "Premium edge (implied vs realized move)",
           "max": 12,
-          "points": 0,
-          "detail": "Implied move \u00b10.8% vs realized avg \u00b14.3% (ratio 0.19\u00d7) \u2014 premium underpays vs the stock's actual earnings moves",
+          "points": 12,
+          "detail": "Implied move \u00b125.0% vs realized avg \u00b14.3% (ratio 5.81\u00d7) \u2014 premium overpays vs history",
           "available": true
         },
         {
@@ -5593,7 +5592,7 @@
           "label": "Price momentum",
           "max": 6,
           "points": 6,
-          "detail": "5d +9.9% \u2022 30d +11.7% \u2022 90d -10.3%",
+          "detail": "5d +2.3% \u2022 30d +9.0% \u2022 90d -19.3%",
           "available": true
         },
         {
@@ -5665,7 +5664,7 @@
           "label": "Catalyst (dated earnings event \u2264 ~30d)",
           "max": 15,
           "points": 0,
-          "detail": "Next earnings ~84 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
+          "detail": "Next earnings ~83 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
           "available": true
         },
         {
@@ -5697,7 +5696,7 @@
           "label": "Liquidity (average daily volume)",
           "max": 10,
           "points": 10,
-          "detail": "Average volume 79,802,296 shares/day \u2014 deep liquidity; getting out is not the problem",
+          "detail": "Average volume 79,011,350 shares/day \u2014 deep liquidity; getting out is not the problem",
           "available": true
         }
       ],
@@ -5714,12 +5713,12 @@
     "name": "Regions Financial Corporation",
     "sector": "Financial Services",
     "industry": "Banks - Regional",
-    "price": 27.74,
-    "pe": 10.9,
+    "price": 27.28,
+    "pe": 11.0,
     "shortInt": "10.0%",
     "shortRatio": 6.0,
     "earningsDate": "2027-01-22",
-    "daysToEarnings": 51,
+    "daysToEarnings": 50,
     "excluded": true,
     "excludedReasons": [
       "Short interest 10.0% of float above the 10% maximum"
@@ -5756,7 +5755,7 @@
           "label": "Catalyst (dated earnings event \u2264 ~30d)",
           "max": 15,
           "points": 0,
-          "detail": "Next earnings ~51 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
+          "detail": "Next earnings ~50 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
           "available": true
         },
         {
@@ -5788,7 +5787,7 @@
           "label": "Liquidity (average daily volume)",
           "max": 10,
           "points": 8,
-          "detail": "Average volume 10,210,909 shares/day \u2014 deep liquidity; getting out is not the problem",
+          "detail": "Average volume 10,381,929 shares/day \u2014 deep liquidity; getting out is not the problem",
           "available": true
         }
       ],
@@ -5805,17 +5804,17 @@
     "name": "Li Auto Inc.",
     "sector": "Consumer Cyclical",
     "industry": "Auto Manufacturers",
-    "price": 12.41,
-    "dayLow": 12.18,
-    "dayHigh": 12.5,
+    "price": 11.74,
+    "dayLow": 11.74,
+    "dayHigh": 11.93,
     "wk52Low": 10.36,
     "wk52High": 20.09,
     "pe": -1,
-    "fwdPe": 86.0,
+    "fwdPe": 30.3,
     "eps": -0.65,
-    "fwdEps": 0.14,
-    "mktCap": "12.1B",
-    "avgVol": "3.1M",
+    "fwdEps": 0.39,
+    "mktCap": "11.5B",
+    "avgVol": "3.2M",
     "div": 0,
     "divYield": "0%",
     "divYieldPct": 0.0,
@@ -5824,9 +5823,9 @@
     "shortInt": "5.4%",
     "shortRatio": 9.8,
     "targets": {
-      "low": 10.02,
-      "avg": 14.89,
-      "high": 21.01
+      "low": 10.04,
+      "avg": 14.86,
+      "high": 21.05
     },
     "analystRatings": {
       "buy": 15,
@@ -5860,11 +5859,11 @@
       }
     ],
     "earningsDate": "Mar 11, 2027",
-    "daysToEarnings": 99,
+    "daysToEarnings": 98,
     "lastYearEarnings": {
       "q": "2025-12",
       "eps": 0.25,
-      "revenue": "12.1B",
+      "revenue": "11.5B",
       "reaction": "+/- TBD"
     },
     "prices52w": [
@@ -5901,38 +5900,38 @@
       {
         "ticker": "AMZN",
         "name": "Amazon.com, Inc.",
-        "price": 258.74,
-        "pe": 20.9,
+        "price": 263.05,
+        "pe": 21.3,
         "rating": "Buy",
-        "target": 326.34,
-        "chg": 5.3
+        "target": 326.5,
+        "chg": 7.1
       },
       {
         "ticker": "TSLA",
         "name": "Tesla, Inc.",
-        "price": 413.73,
-        "pe": 454.6,
+        "price": 423.31,
+        "pe": 465.2,
         "rating": "Buy",
         "target": 421.98,
-        "chg": 2.5
+        "chg": 4.8
       },
       {
         "ticker": "HD",
         "name": "Home Depot, Inc. (The)",
-        "price": 355.29,
+        "price": 357.01,
         "pe": 24.7,
         "rating": "Buy",
         "target": 375.34,
-        "chg": 4.1
+        "chg": 4.6
       },
       {
         "ticker": "NKE",
         "name": "Nike, Inc.",
-        "price": 36.27,
-        "pe": 17.4,
+        "price": 35.66,
+        "pe": 17.1,
         "rating": "Hold",
         "target": 36.5,
-        "chg": -7.3
+        "chg": -7.8
       }
     ],
     "description": "Li Auto Inc. operates in the energy vehicle market in the People's Republic of China. The company designs, develops, manufactures, and sells premium smart electric vehicles. Its product line comprises multi-purpose vehicles and sport utility vehicles. The company offers sales and after sales management, and technology development and corporate management services, as well as manufacturing equipment. It offers its products through online and offline channels. The company was formerly known as Lea",
@@ -5955,26 +5954,26 @@
         16
       ],
       "calls": [
-        4.52,
-        3.6,
-        2.87,
-        2.14,
-        1.41,
-        1.26,
-        1.53,
-        1.8,
-        2.06
+        3.85,
+        3.06,
+        2.32,
+        1.59,
+        1.11,
+        1.37,
+        1.64,
+        1.91,
+        2.17
       ],
       "puts": [
-        2.28,
-        2.02,
-        1.75,
-        1.48,
-        1.21,
-        1.54,
-        2.27,
-        3.0,
-        3.74
+        2.04,
+        1.77,
+        1.5,
+        1.24,
+        1.23,
+        1.96,
+        2.7,
+        3.43,
+        4.36
       ],
       "expiry": "Mar 24, 2027 (est.)"
     },
@@ -6037,10 +6036,10 @@
       ]
     },
     "momentum": {
-      "day5": 16.0,
-      "day30": 12.5,
-      "day90": 4.3,
-      "trend": "Bullish"
+      "day5": -1.1,
+      "day30": 4.9,
+      "day90": -2.6,
+      "trend": "Mixed"
     },
     "growthMetrics": {
       "revenueGrowth": 5.4,
@@ -6050,10 +6049,10 @@
       "signal": "Growing"
     },
     "impliedVolatility": {
-      "iv": 3.1,
-      "expectedMovePct": 1.6,
-      "expectedMoveDollar": 0.2,
-      "signal": "Low IV"
+      "iv": 64.1,
+      "expectedMovePct": 33.2,
+      "expectedMoveDollar": 3.9,
+      "signal": "High IV"
     },
     "fundamentalsExtra": {
       "profitMargin": -4.0,
@@ -6064,7 +6063,7 @@
       "floatShares": "512.7M",
       "sharesOutstanding": "804.7M",
       "exDivDate": "N/A",
-      "earningsEstRevision": -122.2
+      "earningsEstRevision": -159.6
     },
     "earningsMove": {
       "avgAbsMovePct": 2.2,
@@ -6075,8 +6074,8 @@
         2.9,
         1.0
       ],
-      "impliedMovePct": 1.6,
-      "edgeRatio": 0.73
+      "impliedMovePct": 33.2,
+      "edgeRatio": 15.09
     },
     "guidance": {
       "flag": "unknown",
@@ -6089,7 +6088,7 @@
       "note": ""
     },
     "score": {
-      "total": 51,
+      "total": 56,
       "grade": "OKAY",
       "partial": false,
       "partialNote": "",
@@ -6098,8 +6097,8 @@
           "key": "price",
           "label": "Price band ($15\u201320 sweet spot)",
           "max": 12,
-          "points": 9,
-          "detail": "$12.41 \u2014 in the $12\u201325 workable band",
+          "points": 6,
+          "detail": "$11.74 \u2014 in the $10\u201330 outer band",
           "available": true
         },
         {
@@ -6115,7 +6114,7 @@
           "label": "52-week position",
           "max": 10,
           "points": 10,
-          "detail": "38.2% below the 52-week high ($20.09)",
+          "detail": "41.6% below the 52-week high ($20.09)",
           "available": true
         },
         {
@@ -6131,7 +6130,7 @@
           "label": "Days to earnings",
           "max": 8,
           "points": 8,
-          "detail": "99 days to earnings (target \u2265 7 for entry)",
+          "detail": "98 days to earnings (target \u2265 7 for entry)",
           "available": true
         },
         {
@@ -6146,8 +6145,8 @@
           "key": "premium",
           "label": "Premium edge (implied vs realized move)",
           "max": 12,
-          "points": 2,
-          "detail": "Implied move \u00b11.6% vs realized avg \u00b12.2% (ratio 0.73\u00d7) \u2014 premium underpays vs the stock's actual earnings moves",
+          "points": 12,
+          "detail": "Implied move \u00b133.2% vs realized avg \u00b12.2% (ratio 15.09\u00d7) \u2014 premium overpays vs history",
           "available": true
         },
         {
@@ -6162,8 +6161,8 @@
           "key": "momentum",
           "label": "Price momentum",
           "max": 6,
-          "points": 6,
-          "detail": "5d +16.0% \u2022 30d +12.5% \u2022 90d +4.3%",
+          "points": 4,
+          "detail": "5d -1.1% \u2022 30d +4.9% \u2022 90d -2.6%",
           "available": true
         },
         {
@@ -6187,7 +6186,7 @@
     },
     "direction": {
       "verdict": "aligned",
-      "score": 3,
+      "score": 2,
       "signals": [
         {
           "key": "analyst",
@@ -6198,8 +6197,8 @@
         {
           "key": "momentum",
           "label": "Momentum",
-          "lean": "up",
-          "detail": "Price trend is Bullish"
+          "lean": "flat",
+          "detail": "Price trend is Mixed"
         },
         {
           "key": "surprises",
@@ -6229,7 +6228,7 @@
           "label": "Catalyst (dated earnings event \u2264 ~30d)",
           "max": 15,
           "points": 0,
-          "detail": "Next earnings ~99 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
+          "detail": "Next earnings ~98 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
           "available": true
         },
         {
@@ -6261,7 +6260,7 @@
           "label": "Liquidity (average daily volume)",
           "max": 10,
           "points": 6,
-          "detail": "Average volume 3,125,550 shares/day \u2014 workable liquidity",
+          "detail": "Average volume 3,202,975 shares/day \u2014 workable liquidity",
           "available": true
         }
       ],
@@ -6278,17 +6277,17 @@
     "name": "XPeng Inc.",
     "sector": "Consumer Cyclical",
     "industry": "Auto Manufacturers",
-    "price": 8.89,
-    "dayLow": 8.67,
-    "dayHigh": 8.93,
+    "price": 8.25,
+    "dayLow": 8.24,
+    "dayHigh": 8.37,
     "wk52Low": 8.02,
     "wk52High": 21.98,
     "pe": -1,
-    "fwdPe": -45.5,
+    "fwdPe": -42.3,
     "eps": -0.55,
     "fwdEps": -0.2,
-    "mktCap": "8.5B",
-    "avgVol": "7.4M",
+    "mktCap": "7.9B",
+    "avgVol": "7.6M",
     "div": 0,
     "divYield": "0%",
     "divYieldPct": 0.0,
@@ -6297,9 +6296,9 @@
     "shortInt": "5.7%",
     "shortRatio": 6.0,
     "targets": {
-      "low": 8.01,
-      "avg": 15.48,
-      "high": 23.02
+      "low": 8.02,
+      "avg": 15.51,
+      "high": 23.06
     },
     "analystRatings": {
       "buy": 15,
@@ -6333,11 +6332,11 @@
       }
     ],
     "earningsDate": "Mar 18, 2027",
-    "daysToEarnings": 106,
+    "daysToEarnings": 105,
     "lastYearEarnings": {
       "q": "2025-12",
       "eps": 0.52,
-      "revenue": "8.5B",
+      "revenue": "7.9B",
       "reaction": "+/- TBD"
     },
     "prices52w": [
@@ -6367,45 +6366,45 @@
       8.08
     ],
     "risk90d": {
-      "best": 11.52,
+      "best": 11.21,
       "worst": 8.02
     },
     "peers": [
       {
         "ticker": "AMZN",
         "name": "Amazon.com, Inc.",
-        "price": 258.74,
-        "pe": 20.9,
+        "price": 263.03,
+        "pe": 21.3,
         "rating": "Buy",
-        "target": 326.34,
-        "chg": 5.3
+        "target": 326.5,
+        "chg": 7.1
       },
       {
         "ticker": "TSLA",
         "name": "Tesla, Inc.",
-        "price": 413.73,
-        "pe": 454.6,
+        "price": 423.29,
+        "pe": 465.2,
         "rating": "Buy",
         "target": 421.98,
-        "chg": 2.5
+        "chg": 4.8
       },
       {
         "ticker": "HD",
         "name": "Home Depot, Inc. (The)",
-        "price": 355.29,
+        "price": 357.01,
         "pe": 24.7,
         "rating": "Buy",
         "target": 375.34,
-        "chg": 4.1
+        "chg": 4.6
       },
       {
         "ticker": "NKE",
         "name": "Nike, Inc.",
-        "price": 36.27,
-        "pe": 17.4,
+        "price": 35.65,
+        "pe": 17.1,
         "rating": "Hold",
         "target": 36.5,
-        "chg": -7.3
+        "chg": -7.8
       }
     ],
     "description": "XPeng Inc. operates as a physical AI company. It has developed a Physical AI architecture covering Turing AI chips, foundation models, and integrated software and hardware applications. The company's products include smart EVs, robotaxis, and humanoid robots. XPeng Inc. was founded in 2015 and is headquartered in Guangzhou, the People's Republic of China.",
@@ -6417,6 +6416,7 @@
     "peerMismatch": "Review XPEV vs peers on Finviz and Fidelity research. Compare P/E, margins, and growth rates to identify why this stock may trade at a premium or discount.",
     "options": {
       "strikes": [
+        4,
         5,
         6,
         7,
@@ -6424,30 +6424,29 @@
         9,
         10,
         11,
-        12,
-        13
+        12
       ],
       "calls": [
-        3.97,
-        2.97,
-        2.19,
-        1.46,
-        0.85,
-        1.12,
-        1.4,
-        1.67,
-        1.95
+        4.33,
+        3.33,
+        2.39,
+        1.66,
+        0.94,
+        0.96,
+        1.23,
+        1.51,
+        1.78
       ],
       "puts": [
-        1.89,
-        1.61,
-        1.34,
-        1.06,
-        0.9,
-        1.62,
-        2.34,
-        3.19,
-        4.19
+        1.92,
+        1.65,
+        1.37,
+        1.1,
+        0.82,
+        1.3,
+        2.02,
+        2.82,
+        3.82
       ],
       "expiry": "Mar 31, 2027 (est.)"
     },
@@ -6510,10 +6509,10 @@
       ]
     },
     "momentum": {
-      "day5": 2.4,
-      "day30": -1.7,
-      "day90": -20.4,
-      "trend": "Mixed"
+      "day5": -8.2,
+      "day30": -14.7,
+      "day90": -25.9,
+      "trend": "Bearish"
     },
     "growthMetrics": {
       "revenueGrowth": 19.1,
@@ -6523,10 +6522,10 @@
       "signal": "Strong"
     },
     "impliedVolatility": {
-      "iv": 6.3,
-      "expectedMovePct": 3.4,
-      "expectedMoveDollar": 0.3,
-      "signal": "Low IV"
+      "iv": 56.3,
+      "expectedMovePct": 30.2,
+      "expectedMoveDollar": 2.49,
+      "signal": "Moderate IV"
     },
     "fundamentalsExtra": {
       "profitMargin": -4.5,
@@ -6548,8 +6547,8 @@
         6.3,
         0.5
       ],
-      "impliedMovePct": 3.4,
-      "edgeRatio": 0.87
+      "impliedMovePct": 30.2,
+      "edgeRatio": 7.74
     },
     "guidance": {
       "flag": "unknown",
@@ -6562,7 +6561,7 @@
       "note": ""
     },
     "score": {
-      "total": 42,
+      "total": 48,
       "grade": "WEAK",
       "partial": false,
       "partialNote": "",
@@ -6572,7 +6571,7 @@
           "label": "Price band ($15\u201320 sweet spot)",
           "max": 12,
           "points": 3,
-          "detail": "$8.89 \u2014 outside the preferred band \u2014 100-lot capital is heavy or premium thin",
+          "detail": "$8.25 \u2014 outside the preferred band \u2014 100-lot capital is heavy or premium thin",
           "available": true
         },
         {
@@ -6588,7 +6587,7 @@
           "label": "52-week position",
           "max": 10,
           "points": 10,
-          "detail": "59.6% below the 52-week high ($21.98)",
+          "detail": "62.5% below the 52-week high ($21.98)",
           "available": true
         },
         {
@@ -6604,7 +6603,7 @@
           "label": "Days to earnings",
           "max": 8,
           "points": 8,
-          "detail": "106 days to earnings (target \u2265 7 for entry)",
+          "detail": "105 days to earnings (target \u2265 7 for entry)",
           "available": true
         },
         {
@@ -6619,8 +6618,8 @@
           "key": "premium",
           "label": "Premium edge (implied vs realized move)",
           "max": 12,
-          "points": 5,
-          "detail": "Implied move \u00b13.4% vs realized avg \u00b13.9% (ratio 0.87\u00d7) \u2014 premium underpays vs the stock's actual earnings moves",
+          "points": 12,
+          "detail": "Implied move \u00b130.2% vs realized avg \u00b13.9% (ratio 7.74\u00d7) \u2014 premium overpays vs history",
           "available": true
         },
         {
@@ -6635,8 +6634,8 @@
           "key": "momentum",
           "label": "Price momentum",
           "max": 6,
-          "points": 1,
-          "detail": "5d +2.4% \u2022 30d -1.7% \u2022 90d -20.4%",
+          "points": 0,
+          "detail": "5d -8.2% \u2022 30d -14.7% \u2022 90d -25.9%",
           "available": true
         },
         {
@@ -6659,8 +6658,8 @@
       "version": 2
     },
     "direction": {
-      "verdict": "aligned",
-      "score": 2,
+      "verdict": "mixed",
+      "score": 1,
       "signals": [
         {
           "key": "analyst",
@@ -6671,8 +6670,8 @@
         {
           "key": "momentum",
           "label": "Momentum",
-          "lean": "flat",
-          "detail": "Price trend is Mixed"
+          "lean": "down",
+          "detail": "Price trend is Bearish"
         },
         {
           "key": "surprises",
@@ -6702,7 +6701,7 @@
           "label": "Catalyst (dated earnings event \u2264 ~30d)",
           "max": 15,
           "points": 0,
-          "detail": "Next earnings ~106 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
+          "detail": "Next earnings ~105 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
           "available": true
         },
         {
@@ -6734,7 +6733,7 @@
           "label": "Liquidity (average daily volume)",
           "max": 10,
           "points": 8,
-          "detail": "Average volume 7,445,417 shares/day \u2014 deep liquidity; getting out is not the problem",
+          "detail": "Average volume 7,620,072 shares/day \u2014 deep liquidity; getting out is not the problem",
           "available": true
         }
       ],
@@ -6751,15 +6750,15 @@
     "name": "Wells Fargo & Company",
     "sector": "Financial Services",
     "industry": "Banks - Diversified",
-    "price": 81.39,
+    "price": 82.8,
     "pe": 11.5,
     "shortInt": "0%",
     "shortRatio": 0,
     "earningsDate": "2027-01-14",
-    "daysToEarnings": 43,
+    "daysToEarnings": 42,
     "excluded": true,
     "excludedReasons": [
-      "Price $81.39 above the $30 maximum"
+      "Price $82.80 above the $30 maximum"
     ],
     "earningsMove": {
       "avgAbsMovePct": 2.2,
@@ -6793,7 +6792,7 @@
           "label": "Catalyst (dated earnings event \u2264 ~30d)",
           "max": 15,
           "points": 0,
-          "detail": "Next earnings ~43 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
+          "detail": "Next earnings ~42 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
           "available": true
         },
         {
@@ -6825,7 +6824,7 @@
           "label": "Liquidity (average daily volume)",
           "max": 10,
           "points": 8,
-          "detail": "Average volume 14,051,754 shares/day \u2014 deep liquidity; getting out is not the problem",
+          "detail": "Average volume 13,774,158 shares/day \u2014 deep liquidity; getting out is not the problem",
           "available": true
         }
       ],
@@ -6842,15 +6841,15 @@
     "name": "Citigroup Inc.",
     "sector": "Financial Services",
     "industry": "Banks - Diversified",
-    "price": 117.12,
-    "pe": 11.4,
+    "price": 119.46,
+    "pe": 11.5,
     "shortInt": "0.0%",
     "shortRatio": 0.1,
     "earningsDate": "2027-01-14",
-    "daysToEarnings": 43,
+    "daysToEarnings": 42,
     "excluded": true,
     "excludedReasons": [
-      "Price $117.12 above the $30 maximum"
+      "Price $119.46 above the $30 maximum"
     ],
     "earningsMove": {
       "avgAbsMovePct": 3.4,
@@ -6884,7 +6883,7 @@
           "label": "Catalyst (dated earnings event \u2264 ~30d)",
           "max": 15,
           "points": 0,
-          "detail": "Next earnings ~43 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
+          "detail": "Next earnings ~42 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
           "available": true
         },
         {
@@ -6916,7 +6915,7 @@
           "label": "Liquidity (average daily volume)",
           "max": 10,
           "points": 8,
-          "detail": "Average volume 9,868,798 shares/day \u2014 deep liquidity; getting out is not the problem",
+          "detail": "Average volume 10,025,462 shares/day \u2014 deep liquidity; getting out is not the problem",
           "available": true
         }
       ],
@@ -6934,15 +6933,15 @@
     "name": "Bank of America Corporation",
     "sector": "Financial Services",
     "industry": "Banks - Diversified",
-    "price": 48.64,
-    "pe": 11.6,
+    "price": 48.95,
+    "pe": 11.7,
     "shortInt": "0%",
     "shortRatio": 0,
     "earningsDate": "2027-01-15",
-    "daysToEarnings": 44,
+    "daysToEarnings": 43,
     "excluded": true,
     "excludedReasons": [
-      "Price $48.64 above the $30 maximum"
+      "Price $48.95 above the $30 maximum"
     ],
     "earningsMove": {
       "avgAbsMovePct": 2.1,
@@ -6976,7 +6975,7 @@
           "label": "Catalyst (dated earnings event \u2264 ~30d)",
           "max": 15,
           "points": 0,
-          "detail": "Next earnings ~44 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
+          "detail": "Next earnings ~43 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
           "available": true
         },
         {
@@ -7008,7 +7007,7 @@
           "label": "Liquidity (average daily volume)",
           "max": 10,
           "points": 10,
-          "detail": "Average volume 38,308,206 shares/day \u2014 deep liquidity; getting out is not the problem",
+          "detail": "Average volume 38,657,091 shares/day \u2014 deep liquidity; getting out is not the problem",
           "available": true
         }
       ],
@@ -7025,15 +7024,15 @@
     "name": "Alcoa Corporation",
     "sector": "Basic Materials",
     "industry": "Aluminum",
-    "price": 36.47,
-    "pe": 6.3,
+    "price": 37.16,
+    "pe": 6.2,
     "shortInt": "5.1%",
     "shortRatio": 2.6,
     "earningsDate": "2027-01-21",
-    "daysToEarnings": 50,
+    "daysToEarnings": 49,
     "excluded": true,
     "excludedReasons": [
-      "Price $36.47 above the $30 maximum"
+      "Price $37.16 above the $30 maximum"
     ],
     "earningsMove": {
       "avgAbsMovePct": 7.3,
@@ -7067,7 +7066,7 @@
           "label": "Catalyst (dated earnings event \u2264 ~30d)",
           "max": 15,
           "points": 0,
-          "detail": "Next earnings ~50 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
+          "detail": "Next earnings ~49 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
           "available": true
         },
         {
@@ -7099,7 +7098,7 @@
           "label": "Liquidity (average daily volume)",
           "max": 10,
           "points": 6,
-          "detail": "Average volume 4,533,346 shares/day \u2014 workable liquidity",
+          "detail": "Average volume 4,581,093 shares/day \u2014 workable liquidity",
           "available": true
         }
       ],
@@ -7116,15 +7115,15 @@
     "name": "U.S. Bancorp",
     "sector": "Financial Services",
     "industry": "Banks - Regional",
-    "price": 58.68,
-    "pe": 11.4,
+    "price": 58.75,
+    "pe": 11.5,
     "shortInt": "0%",
     "shortRatio": 0,
     "earningsDate": "2027-01-15",
-    "daysToEarnings": 44,
+    "daysToEarnings": 43,
     "excluded": true,
     "excludedReasons": [
-      "Price $58.68 above the $30 maximum"
+      "Price $58.75 above the $30 maximum"
     ],
     "earningsMove": {
       "avgAbsMovePct": 1.7,
@@ -7158,7 +7157,7 @@
           "label": "Catalyst (dated earnings event \u2264 ~30d)",
           "max": 15,
           "points": 0,
-          "detail": "Next earnings ~44 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
+          "detail": "Next earnings ~43 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
           "available": true
         },
         {
@@ -7190,7 +7189,7 @@
           "label": "Liquidity (average daily volume)",
           "max": 10,
           "points": 8,
-          "detail": "Average volume 7,430,095 shares/day \u2014 deep liquidity; getting out is not the problem",
+          "detail": "Average volume 7,422,995 shares/day \u2014 deep liquidity; getting out is not the problem",
           "available": true
         }
       ],
@@ -7207,15 +7206,15 @@
     "name": "Citizens Financial Group, Inc.",
     "sector": "Financial Services",
     "industry": "Banks - Regional",
-    "price": 62.09,
-    "pe": 12.5,
+    "price": 61.8,
+    "pe": 12.3,
     "shortInt": "0%",
     "shortRatio": 0,
     "earningsDate": "2027-01-15",
-    "daysToEarnings": 44,
+    "daysToEarnings": 43,
     "excluded": true,
     "excludedReasons": [
-      "Price $62.09 above the $30 maximum"
+      "Price $61.80 above the $30 maximum"
     ],
     "earningsMove": {
       "avgAbsMovePct": 2.1,
@@ -7249,7 +7248,7 @@
           "label": "Catalyst (dated earnings event \u2264 ~30d)",
           "max": 15,
           "points": 0,
-          "detail": "Next earnings ~44 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
+          "detail": "Next earnings ~43 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
           "available": true
         },
         {
@@ -7281,7 +7280,7 @@
           "label": "Liquidity (average daily volume)",
           "max": 10,
           "points": 6,
-          "detail": "Average volume 4,230,517 shares/day \u2014 workable liquidity",
+          "detail": "Average volume 4,275,679 shares/day \u2014 workable liquidity",
           "available": true
         }
       ],
@@ -7298,15 +7297,15 @@
     "name": "M&T Bank Corporation",
     "sector": "Financial Services",
     "industry": "Banks - Regional",
-    "price": 214.12,
-    "pe": 11.2,
+    "price": 212.54,
+    "pe": 11.3,
     "shortInt": "3.9%",
     "shortRatio": 5.3,
     "earningsDate": "2027-01-19",
-    "daysToEarnings": 48,
+    "daysToEarnings": 47,
     "excluded": true,
     "excludedReasons": [
-      "Price $214.12 above the $30 maximum"
+      "Price $212.54 above the $30 maximum"
     ],
     "earningsMove": {
       "avgAbsMovePct": 1.3,
@@ -7340,7 +7339,7 @@
           "label": "Catalyst (dated earnings event \u2264 ~30d)",
           "max": 15,
           "points": 0,
-          "detail": "Next earnings ~48 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
+          "detail": "Next earnings ~47 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
           "available": true
         },
         {
@@ -7372,7 +7371,7 @@
           "label": "Liquidity (average daily volume)",
           "max": 10,
           "points": 4,
-          "detail": "Average volume 972,359 shares/day \u2014 workable liquidity",
+          "detail": "Average volume 959,103 shares/day \u2014 workable liquidity",
           "available": true
         }
       ],
@@ -7389,15 +7388,15 @@
     "name": "Truist Financial Corporation",
     "sector": "Financial Services",
     "industry": "Banks - Regional",
-    "price": 47.85,
-    "pe": 12.3,
+    "price": 47.59,
+    "pe": 12.1,
     "shortInt": "2.6%",
     "shortRatio": 4.0,
     "earningsDate": "2027-01-20",
-    "daysToEarnings": 49,
+    "daysToEarnings": 48,
     "excluded": true,
     "excludedReasons": [
-      "Price $47.85 above the $30 maximum"
+      "Price $47.59 above the $30 maximum"
     ],
     "earningsMove": {
       "avgAbsMovePct": 1.5,
@@ -7431,7 +7430,7 @@
           "label": "Catalyst (dated earnings event \u2264 ~30d)",
           "max": 15,
           "points": 0,
-          "detail": "Next earnings ~49 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
+          "detail": "Next earnings ~48 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
           "available": true
         },
         {
@@ -7463,7 +7462,7 @@
           "label": "Liquidity (average daily volume)",
           "max": 10,
           "points": 8,
-          "detail": "Average volume 7,794,009 shares/day \u2014 deep liquidity; getting out is not the problem",
+          "detail": "Average volume 7,843,912 shares/day \u2014 deep liquidity; getting out is not the problem",
           "available": true
         }
       ],
@@ -7480,15 +7479,15 @@
     "name": "Zions Bancorporation, National Association",
     "sector": "Financial Services",
     "industry": "Banks - Regional",
-    "price": 62.36,
-    "pe": 7.7,
+    "price": 61.83,
+    "pe": 7.8,
     "shortInt": "5.3%",
     "shortRatio": 3.9,
     "earningsDate": "2027-01-21",
-    "daysToEarnings": 50,
+    "daysToEarnings": 49,
     "excluded": true,
     "excludedReasons": [
-      "Price $62.36 above the $30 maximum"
+      "Price $61.83 above the $30 maximum"
     ],
     "earningsMove": {
       "avgAbsMovePct": 1.9,
@@ -7522,7 +7521,7 @@
           "label": "Catalyst (dated earnings event \u2264 ~30d)",
           "max": 15,
           "points": 0,
-          "detail": "Next earnings ~50 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
+          "detail": "Next earnings ~49 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
           "available": true
         },
         {
@@ -7554,7 +7553,7 @@
           "label": "Liquidity (average daily volume)",
           "max": 10,
           "points": 6,
-          "detail": "Average volume 1,510,837 shares/day \u2014 workable liquidity",
+          "detail": "Average volume 1,527,401 shares/day \u2014 workable liquidity",
           "available": true
         }
       ],
@@ -7571,15 +7570,15 @@
     "name": "Fifth Third Bancorp",
     "sector": "Financial Services",
     "industry": "Banks - Regional",
-    "price": 51.36,
-    "pe": 17.2,
+    "price": 51.05,
+    "pe": 17.4,
     "shortInt": "0%",
     "shortRatio": 0,
     "earningsDate": "2027-01-19",
-    "daysToEarnings": 48,
+    "daysToEarnings": 47,
     "excluded": true,
     "excludedReasons": [
-      "Price $51.36 above the $30 maximum"
+      "Price $51.05 above the $30 maximum"
     ],
     "earningsMove": {
       "avgAbsMovePct": 1.9,
@@ -7613,7 +7612,7 @@
           "label": "Catalyst (dated earnings event \u2264 ~30d)",
           "max": 15,
           "points": 0,
-          "detail": "Next earnings ~48 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
+          "detail": "Next earnings ~47 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
           "available": true
         },
         {
@@ -7645,7 +7644,7 @@
           "label": "Liquidity (average daily volume)",
           "max": 10,
           "points": 8,
-          "detail": "Average volume 6,431,346 shares/day \u2014 deep liquidity; getting out is not the problem",
+          "detail": "Average volume 6,509,746 shares/day \u2014 deep liquidity; getting out is not the problem",
           "available": true
         }
       ],
@@ -7751,15 +7750,15 @@
     "name": "Ally Financial Inc.",
     "sector": "Financial Services",
     "industry": "Credit Services",
-    "price": 38.38,
+    "price": 37.61,
     "pe": 8.8,
     "shortInt": "4.4%",
     "shortRatio": 3.1,
     "earningsDate": "2027-01-20",
-    "daysToEarnings": 49,
+    "daysToEarnings": 48,
     "excluded": true,
     "excludedReasons": [
-      "Price $38.38 above the $30 maximum"
+      "Price $37.61 above the $30 maximum"
     ],
     "earningsMove": {
       "avgAbsMovePct": 2.1,
@@ -7793,7 +7792,7 @@
           "label": "Catalyst (dated earnings event \u2264 ~30d)",
           "max": 15,
           "points": 0,
-          "detail": "Next earnings ~49 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
+          "detail": "Next earnings ~48 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
           "available": true
         },
         {
@@ -7825,7 +7824,7 @@
           "label": "Liquidity (average daily volume)",
           "max": 10,
           "points": 6,
-          "detail": "Average volume 3,878,595 shares/day \u2014 workable liquidity",
+          "detail": "Average volume 3,920,583 shares/day \u2014 workable liquidity",
           "available": true
         }
       ],
@@ -7842,15 +7841,15 @@
     "name": "United Airlines Holdings, Inc.",
     "sector": "Industrials",
     "industry": "Airlines",
-    "price": 106.79,
+    "price": 107.0,
     "pe": 9.8,
     "shortInt": "2.7%",
     "shortRatio": 1.6,
     "earningsDate": "2027-01-26",
-    "daysToEarnings": 55,
+    "daysToEarnings": 54,
     "excluded": true,
     "excludedReasons": [
-      "Price $106.79 above the $30 maximum"
+      "Price $107.00 above the $30 maximum"
     ],
     "earningsMove": {
       "avgAbsMovePct": 3.4,
@@ -7884,7 +7883,7 @@
           "label": "Catalyst (dated earnings event \u2264 ~30d)",
           "max": 15,
           "points": 0,
-          "detail": "Next earnings ~55 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
+          "detail": "Next earnings ~54 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
           "available": true
         },
         {
@@ -7916,7 +7915,7 @@
           "label": "Liquidity (average daily volume)",
           "max": 10,
           "points": 6,
-          "detail": "Average volume 4,757,675 shares/day \u2014 workable liquidity",
+          "detail": "Average volume 4,789,345 shares/day \u2014 workable liquidity",
           "available": true
         }
       ],
@@ -8022,15 +8021,15 @@
     "name": "Southwest Airlines Co.",
     "sector": "Industrials",
     "industry": "Airlines",
-    "price": 46.51,
-    "pe": 22.7,
+    "price": 45.97,
+    "pe": 22.4,
     "shortInt": "5.3%",
     "shortRatio": 3.1,
     "earningsDate": "2027-01-27",
-    "daysToEarnings": 56,
+    "daysToEarnings": 55,
     "excluded": true,
     "excludedReasons": [
-      "Price $46.51 above the $30 maximum"
+      "Price $45.97 above the $30 maximum"
     ],
     "earningsMove": {
       "avgAbsMovePct": 2.0,
@@ -8064,7 +8063,7 @@
           "label": "Catalyst (dated earnings event \u2264 ~30d)",
           "max": 15,
           "points": 0,
-          "detail": "Next earnings ~56 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
+          "detail": "Next earnings ~55 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
           "available": true
         },
         {
@@ -8096,7 +8095,7 @@
           "label": "Liquidity (average daily volume)",
           "max": 10,
           "points": 8,
-          "detail": "Average volume 5,912,445 shares/day \u2014 deep liquidity; getting out is not the problem",
+          "detail": "Average volume 5,955,970 shares/day \u2014 deep liquidity; getting out is not the problem",
           "available": true
         }
       ],
@@ -8279,15 +8278,15 @@
     "name": "Verizon Communications Inc.",
     "sector": "Communication Services",
     "industry": "Telecom Services",
-    "price": 47.25,
-    "pe": 12.0,
+    "price": 47.53,
+    "pe": 12.1,
     "shortInt": "2.1%",
     "shortRatio": 3.3,
     "earningsDate": "2027-01-28",
-    "daysToEarnings": 57,
+    "daysToEarnings": 56,
     "excluded": true,
     "excludedReasons": [
-      "Price $47.25 above the $30 maximum"
+      "Price $47.53 above the $30 maximum"
     ],
     "earningsMove": {
       "avgAbsMovePct": 1.8,
@@ -8321,7 +8320,7 @@
           "label": "Catalyst (dated earnings event \u2264 ~30d)",
           "max": 15,
           "points": 0,
-          "detail": "Next earnings ~57 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
+          "detail": "Next earnings ~56 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
           "available": true
         },
         {
@@ -8353,7 +8352,7 @@
           "label": "Liquidity (average daily volume)",
           "max": 10,
           "points": 10,
-          "detail": "Average volume 24,162,281 shares/day \u2014 deep liquidity; getting out is not the problem",
+          "detail": "Average volume 24,214,698 shares/day \u2014 deep liquidity; getting out is not the problem",
           "available": true
         }
       ],
@@ -8637,15 +8636,15 @@
     "name": "Royal Caribbean Cruises Ltd.",
     "sector": "Consumer Cyclical",
     "industry": "Travel Services",
-    "price": 320.93,
-    "pe": 19.0,
+    "price": 330.92,
+    "pe": 19.6,
     "shortInt": "6.3%",
     "shortRatio": 5.5,
     "earningsDate": "2027-01-26",
-    "daysToEarnings": 55,
+    "daysToEarnings": 54,
     "excluded": true,
     "excludedReasons": [
-      "Price $320.93 above the $30 maximum"
+      "Price $330.92 above the $30 maximum"
     ],
     "earningsMove": {
       "avgAbsMovePct": 4.2,
@@ -8679,7 +8678,7 @@
           "label": "Catalyst (dated earnings event \u2264 ~30d)",
           "max": 15,
           "points": 0,
-          "detail": "Next earnings ~55 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
+          "detail": "Next earnings ~54 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
           "available": true
         },
         {
@@ -8711,7 +8710,7 @@
           "label": "Liquidity (average daily volume)",
           "max": 10,
           "points": 6,
-          "detail": "Average volume 2,426,710 shares/day \u2014 workable liquidity",
+          "detail": "Average volume 2,427,166 shares/day \u2014 workable liquidity",
           "available": true
         }
       ],
@@ -9416,15 +9415,15 @@
     "name": "Intel Corporation",
     "sector": "Technology",
     "industry": "Semiconductors",
-    "price": 59.2,
+    "price": 60.1,
     "pe": -1,
     "shortInt": "3.2%",
     "shortRatio": 1.2,
     "earningsDate": "2027-01-28",
-    "daysToEarnings": 57,
+    "daysToEarnings": 56,
     "excluded": true,
     "excludedReasons": [
-      "Price $59.20 above the $30 maximum"
+      "Price $60.10 above the $30 maximum"
     ],
     "earningsMove": {
       "avgAbsMovePct": 7.3,
@@ -9458,7 +9457,7 @@
           "label": "Catalyst (dated earnings event \u2264 ~30d)",
           "max": 15,
           "points": 0,
-          "detail": "Next earnings ~57 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
+          "detail": "Next earnings ~56 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
           "available": true
         },
         {
@@ -9490,7 +9489,7 @@
           "label": "Liquidity (average daily volume)",
           "max": 10,
           "points": 10,
-          "detail": "Average volume 120,210,415 shares/day \u2014 deep liquidity; getting out is not the problem",
+          "detail": "Average volume 122,513,537 shares/day \u2014 deep liquidity; getting out is not the problem",
           "available": true
         }
       ],
@@ -9508,19 +9507,31 @@
     "name": "Palantir Technologies Inc.",
     "sector": "Technology",
     "industry": "Software - Infrastructure",
-    "price": 184.11,
-    "pe": 158.7,
+    "price": 182.82,
+    "pe": 122.7,
     "shortInt": "2.5%",
     "shortRatio": 2.2,
-    "earningsDate": "2026-11-02",
-    "daysToEarnings": 1,
+    "earningsDate": "2027-02-01",
+    "daysToEarnings": 60,
     "excluded": true,
     "excludedReasons": [
-      "Price $184.11 above the $30 maximum"
+      "Price $182.82 above the $30 maximum"
     ],
+    "earningsMove": {
+      "avgAbsMovePct": 6.0,
+      "count": 4,
+      "moves": [
+        7.2,
+        6.5,
+        8.7,
+        1.6
+      ],
+      "impliedMovePct": null,
+      "edgeRatio": null
+    },
     "score": null,
     "squeezeScore": {
-      "total": 39,
+      "total": 28,
       "grade": "THIN",
       "partial": false,
       "partialNote": "",
@@ -9537,8 +9548,8 @@
           "key": "catalyst",
           "label": "Catalyst (dated earnings event \u2264 ~30d)",
           "max": 15,
-          "points": 11,
-          "detail": "Earnings in 1 days \u2014 imminent \u2014 the event is now; entry from here is a chase",
+          "points": 0,
+          "detail": "Next earnings ~60 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
           "available": true
         },
         {
@@ -9570,27 +9581,17 @@
           "label": "Liquidity (average daily volume)",
           "max": 10,
           "points": 10,
-          "detail": "Average volume 24,874,123 shares/day \u2014 deep liquidity; getting out is not the problem",
+          "detail": "Average volume 24,218,554 shares/day \u2014 deep liquidity; getting out is not the problem",
           "available": true
         }
       ],
       "version": 1,
-      "eligible": true,
-      "capNote": "",
+      "eligible": false,
+      "capNote": "Not squeeze-eligible: no dated earnings catalyst within ~30 days \u2014 score capped at 39. Fuel without an ignition date is just a crowded stock.",
       "fastCover": false,
-      "flags": []
-    },
-    "earningsMove": {
-      "avgAbsMovePct": 6.0,
-      "count": 4,
-      "moves": [
-        7.2,
-        6.5,
-        8.7,
-        1.6
-      ],
-      "impliedMovePct": null,
-      "edgeRatio": null
+      "flags": [
+        "no-catalyst"
+      ]
     }
   },
   "BBAI": {
@@ -12164,17 +12165,17 @@
     "name": "HP Inc.",
     "sector": "Technology",
     "industry": "Computer Hardware",
-    "price": 30.66,
-    "dayLow": 29.98,
-    "dayHigh": 31.53,
+    "price": 30.87,
+    "dayLow": 30.13,
+    "dayHigh": 30.92,
     "wk52Low": 17.56,
     "wk52High": 36.23,
-    "pe": 11.7,
-    "fwdPe": 9.1,
-    "eps": 2.62,
+    "pe": 11.8,
+    "fwdPe": 9.2,
+    "eps": 2.61,
     "fwdEps": 3.37,
-    "mktCap": "27.6B",
-    "avgVol": "14.6M",
+    "mktCap": "27.8B",
+    "avgVol": "14.5M",
     "div": 1.24,
     "divYield": "4.0%",
     "divYieldPct": 4.0,
@@ -12219,11 +12220,11 @@
       }
     ],
     "earningsDate": "Feb 23, 2027",
-    "daysToEarnings": 83,
+    "daysToEarnings": 82,
     "lastYearEarnings": {
       "q": "2026-01",
       "eps": 0.81,
-      "revenue": "27.6B",
+      "revenue": "27.8B",
       "reaction": "+/- TBD"
     },
     "prices52w": [
@@ -12260,38 +12261,38 @@
       {
         "ticker": "AAPL",
         "name": "Apple Inc.",
-        "price": 354.0,
-        "pe": 38.9,
+        "price": 351.31,
+        "pe": 39.4,
         "rating": "Buy",
         "target": 347.36,
-        "chg": 4.7
+        "chg": 3.9
       },
       {
         "ticker": "MSFT",
         "name": "Microsoft Corporation",
-        "price": 487.2,
-        "pe": 25.4,
+        "price": 471.99,
+        "pe": 24.6,
         "rating": "Buy",
         "target": 636.18,
-        "chg": -3.7
+        "chg": -6.7
       },
       {
         "ticker": "GOOGL",
         "name": "Alphabet Inc.",
-        "price": 295.16,
+        "price": 292.98,
         "pe": 15.3,
         "rating": "Buy",
         "target": 394.33,
-        "chg": 5.8
+        "chg": 5.0
       },
       {
         "ticker": "META",
         "name": "Meta Platforms, Inc.",
-        "price": 633.47,
-        "pe": 21.6,
+        "price": 644.35,
+        "pe": 21.3,
         "rating": "Buy",
-        "target": 842.54,
-        "chg": 4.4
+        "target": 844.26,
+        "chg": 6.2
       }
     ],
     "description": "HP Inc. provides personal computing, printing, 3D printing, hybrid work, gaming, and other related technologies in the United States and internationally. The company operates through three segments: Personal Systems, Printing, and Corporate Investments. The Personal Systems segment offers commercial and consumer desktops and notebooks, workstations, thin clients, retail point-of-sale systems, displays, software, hybrid systems, and endpoint security and services, as well as lifecycle services, i",
@@ -12314,26 +12315,26 @@
         41.0
       ],
       "calls": [
-        9.91,
-        7.92,
-        6.04,
-        4.15,
-        2.61,
-        3.23,
-        3.85,
-        4.47,
-        5.09
+        10.12,
+        8.09,
+        6.2,
+        4.32,
+        2.57,
+        3.18,
+        3.8,
+        4.41,
+        5.03
       ],
       "puts": [
-        4.92,
-        4.3,
-        3.68,
-        3.06,
-        2.78,
-        4.67,
-        6.55,
-        8.43,
-        10.59
+        4.96,
+        4.35,
+        3.73,
+        3.12,
+        2.63,
+        4.52,
+        6.4,
+        8.28,
+        10.38
       ],
       "expiry": "Mar 08, 2027 (est.)"
     },
@@ -12421,10 +12422,10 @@
       ]
     },
     "momentum": {
-      "day5": 6.1,
-      "day30": 6.5,
-      "day90": -1.2,
-      "trend": "Bullish"
+      "day5": -0.9,
+      "day30": 9.2,
+      "day90": -2.4,
+      "trend": "Mixed"
     },
     "growthMetrics": {
       "revenueGrowth": 9.3,
@@ -12434,10 +12435,10 @@
       "signal": "Growing"
     },
     "impliedVolatility": {
-      "iv": 0.0,
-      "expectedMovePct": 0.0,
-      "expectedMoveDollar": 0.0,
-      "signal": "Low IV"
+      "iv": 51.2,
+      "expectedMovePct": 24.3,
+      "expectedMoveDollar": 7.49,
+      "signal": "Moderate IV"
     },
     "fundamentalsExtra": {
       "profitMargin": 4.0,
@@ -12448,7 +12449,7 @@
       "floatShares": "901.0M",
       "sharesOutstanding": "901.8M",
       "exDivDate": "1796774400",
-      "earningsEstRevision": 28.6
+      "earningsEstRevision": 29.1
     },
     "earningsMove": {
       "avgAbsMovePct": 2.1,
@@ -12459,8 +12460,8 @@
         1.0,
         1.8
       ],
-      "impliedMovePct": 0.0,
-      "edgeRatio": null
+      "impliedMovePct": 24.3,
+      "edgeRatio": 11.57
     },
     "guidance": {
       "flag": "unknown",
@@ -12473,7 +12474,7 @@
       "note": "Ex-dividend date 2026-12-09 falls inside the covered-call holding window \u2014 an in-the-money short call is likely to be exercised early (the day before the ex-date). Plan strike/expiry around it."
     },
     "score": {
-      "total": 55,
+      "total": 63,
       "grade": "OKAY",
       "partial": false,
       "partialNote": "",
@@ -12483,7 +12484,7 @@
           "label": "Price band ($15\u201320 sweet spot)",
           "max": 12,
           "points": 3,
-          "detail": "$30.66 \u2014 outside the preferred band \u2014 100-lot capital is heavy or premium thin",
+          "detail": "$30.87 \u2014 outside the preferred band \u2014 100-lot capital is heavy or premium thin",
           "available": true
         },
         {
@@ -12491,15 +12492,15 @@
           "label": "P/E valuation",
           "max": 12,
           "points": 12,
-          "detail": "P/E 11.7 (threshold < 50, S&P avg ~16)",
+          "detail": "P/E 11.8 (threshold < 50, S&P avg ~16)",
           "available": true
         },
         {
           "key": "position",
           "label": "52-week position",
           "max": 10,
-          "points": 6,
-          "detail": "15.4% below the 52-week high ($36.23)",
+          "points": 4,
+          "detail": "14.8% below the 52-week high ($36.23)",
           "available": true
         },
         {
@@ -12515,7 +12516,7 @@
           "label": "Days to earnings",
           "max": 8,
           "points": 8,
-          "detail": "83 days to earnings (target \u2265 7 for entry)",
+          "detail": "82 days to earnings (target \u2265 7 for entry)",
           "available": true
         },
         {
@@ -12530,8 +12531,8 @@
           "key": "premium",
           "label": "Premium edge (implied vs realized move)",
           "max": 12,
-          "points": 0,
-          "detail": "Implied move \u00b10.0% vs realized avg \u00b12.1% (ratio 0.00\u00d7) \u2014 premium underpays vs the stock's actual earnings moves",
+          "points": 12,
+          "detail": "Implied move \u00b124.3% vs realized avg \u00b12.1% (ratio 11.57\u00d7) \u2014 premium overpays vs history",
           "available": true
         },
         {
@@ -12546,8 +12547,8 @@
           "key": "momentum",
           "label": "Price momentum",
           "max": 6,
-          "points": 6,
-          "detail": "5d +6.1% \u2022 30d +6.5% \u2022 90d -1.2%",
+          "points": 4,
+          "detail": "5d -0.9% \u2022 30d +9.2% \u2022 90d -2.4%",
           "available": true
         },
         {
@@ -12571,7 +12572,7 @@
     },
     "direction": {
       "verdict": "mixed",
-      "score": 1,
+      "score": 0,
       "signals": [
         {
           "key": "analyst",
@@ -12588,8 +12589,8 @@
         {
           "key": "momentum",
           "label": "Momentum",
-          "lean": "up",
-          "detail": "Price trend is Bullish"
+          "lean": "flat",
+          "detail": "Price trend is Mixed"
         },
         {
           "key": "surprises",
@@ -12619,7 +12620,7 @@
           "label": "Catalyst (dated earnings event \u2264 ~30d)",
           "max": 15,
           "points": 0,
-          "detail": "Next earnings ~83 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
+          "detail": "Next earnings ~82 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
           "available": true
         },
         {
@@ -12651,7 +12652,7 @@
           "label": "Liquidity (average daily volume)",
           "max": 10,
           "points": 8,
-          "detail": "Average volume 14,614,746 shares/day \u2014 deep liquidity; getting out is not the problem",
+          "detail": "Average volume 14,504,903 shares/day \u2014 deep liquidity; getting out is not the problem",
           "available": true
         }
       ],
@@ -12937,15 +12938,15 @@
     "name": "Nokia Oyj",
     "sector": "Technology",
     "industry": "Communication Equipment",
-    "price": 7.91,
-    "pe": 49.4,
+    "price": 7.92,
+    "pe": 49.5,
     "shortInt": "1.5%",
     "shortRatio": 1.1,
     "earningsDate": "2027-01-28",
-    "daysToEarnings": 57,
+    "daysToEarnings": 56,
     "excluded": true,
     "excludedReasons": [
-      "Price $7.91 below the $8 minimum"
+      "Price $7.92 below the $8 minimum"
     ],
     "earningsMove": {
       "avgAbsMovePct": 1.2,
@@ -12979,7 +12980,7 @@
           "label": "Catalyst (dated earnings event \u2264 ~30d)",
           "max": 15,
           "points": 0,
-          "detail": "Next earnings ~57 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
+          "detail": "Next earnings ~56 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
           "available": true
         },
         {
@@ -13011,7 +13012,7 @@
           "label": "Liquidity (average daily volume)",
           "max": 10,
           "points": 10,
-          "detail": "Average volume 76,379,854 shares/day \u2014 deep liquidity; getting out is not the problem",
+          "detail": "Average volume 77,307,204 shares/day \u2014 deep liquidity; getting out is not the problem",
           "available": true
         }
       ],
@@ -13029,12 +13030,12 @@
     "name": "SoFi Technologies, Inc.",
     "sector": "Financial Services",
     "industry": "Credit Services",
-    "price": 13.48,
-    "pe": 24.5,
+    "price": 13.88,
+    "pe": 25.2,
     "shortInt": "15.7%",
     "shortRatio": 3.5,
     "earningsDate": "2027-01-29",
-    "daysToEarnings": 58,
+    "daysToEarnings": 57,
     "excluded": true,
     "excludedReasons": [
       "Short interest 15.7% of float above the 10% maximum"
@@ -13071,7 +13072,7 @@
           "label": "Catalyst (dated earnings event \u2264 ~30d)",
           "max": 15,
           "points": 0,
-          "detail": "Next earnings ~58 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
+          "detail": "Next earnings ~57 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
           "available": true
         },
         {
@@ -13103,7 +13104,7 @@
           "label": "Liquidity (average daily volume)",
           "max": 10,
           "points": 10,
-          "detail": "Average volume 49,435,601 shares/day \u2014 deep liquidity; getting out is not the problem",
+          "detail": "Average volume 49,766,772 shares/day \u2014 deep liquidity; getting out is not the problem",
           "available": true
         }
       ],
@@ -14459,15 +14460,15 @@
     "name": "GameStop Corp.",
     "sector": "Consumer Cyclical",
     "industry": "Specialty Retail",
-    "price": 25.57,
-    "pe": 17.3,
+    "price": 25.64,
+    "pe": 16.4,
     "shortInt": "8.8%",
     "shortRatio": 5.2,
     "earningsDate": "2026-12-08",
-    "daysToEarnings": 6,
+    "daysToEarnings": 5,
     "excluded": true,
     "excludedReasons": [
-      "Only 9.6% below the 52-week high (needs \u2265 10%) \u2014 too close to highs, likely priced in"
+      "Only 9.4% below the 52-week high (needs \u2265 10%) \u2014 too close to highs, likely priced in"
     ],
     "earningsMove": {
       "avgAbsMovePct": 7.7,
@@ -14500,7 +14501,7 @@
           "label": "Catalyst (dated earnings event \u2264 ~30d)",
           "max": 15,
           "points": 15,
-          "detail": "Earnings in 6 days \u2014 in the entry sweet spot \u2014 close enough to ignite, far enough to position",
+          "detail": "Earnings in 5 days \u2014 in the entry sweet spot \u2014 close enough to ignite, far enough to position",
           "available": true
         },
         {
@@ -14532,7 +14533,7 @@
           "label": "Liquidity (average daily volume)",
           "max": 10,
           "points": 8,
-          "detail": "Average volume 9,021,478 shares/day \u2014 deep liquidity; getting out is not the problem",
+          "detail": "Average volume 8,975,229 shares/day \u2014 deep liquidity; getting out is not the problem",
           "available": true
         }
       ],
@@ -14547,12 +14548,12 @@
     "name": "Chewy, Inc.",
     "sector": "Consumer Cyclical",
     "industry": "Internet Retail",
-    "price": 19.94,
-    "pe": 30.7,
+    "price": 19.64,
+    "pe": 31.2,
     "shortInt": "11.1%",
     "shortRatio": 3.6,
     "earningsDate": "2026-12-09",
-    "daysToEarnings": 7,
+    "daysToEarnings": 6,
     "excluded": true,
     "excludedReasons": [
       "Short interest 11.1% of float above the 10% maximum"
@@ -14589,7 +14590,7 @@
           "label": "Catalyst (dated earnings event \u2264 ~30d)",
           "max": 15,
           "points": 15,
-          "detail": "Earnings in 7 days \u2014 in the entry sweet spot \u2014 close enough to ignite, far enough to position",
+          "detail": "Earnings in 6 days \u2014 in the entry sweet spot \u2014 close enough to ignite, far enough to position",
           "available": true
         },
         {
@@ -14621,7 +14622,7 @@
           "label": "Liquidity (average daily volume)",
           "max": 10,
           "points": 8,
-          "detail": "Average volume 8,346,214 shares/day \u2014 deep liquidity; getting out is not the problem",
+          "detail": "Average volume 8,384,896 shares/day \u2014 deep liquidity; getting out is not the problem",
           "available": true
         }
       ],
@@ -14636,15 +14637,15 @@
     "name": "BlackBerry Limited",
     "sector": "Technology",
     "industry": "Software - Infrastructure",
-    "price": 9.55,
-    "pe": 73.5,
+    "price": 10.27,
+    "pe": 79.0,
     "shortInt": "5.7%",
     "shortRatio": 2.5,
     "earningsDate": "2026-12-17",
-    "daysToEarnings": 15,
+    "daysToEarnings": 14,
     "excluded": true,
     "excludedReasons": [
-      "P/E 73.5 above the 50 maximum"
+      "P/E 79.0 above the 50 maximum"
     ],
     "earningsMove": {
       "avgAbsMovePct": 5.0,
@@ -14678,7 +14679,7 @@
           "label": "Catalyst (dated earnings event \u2264 ~30d)",
           "max": 15,
           "points": 15,
-          "detail": "Earnings in 15 days \u2014 in the entry sweet spot \u2014 close enough to ignite, far enough to position",
+          "detail": "Earnings in 14 days \u2014 in the entry sweet spot \u2014 close enough to ignite, far enough to position",
           "available": true
         },
         {
@@ -14710,7 +14711,7 @@
           "label": "Liquidity (average daily volume)",
           "max": 10,
           "points": 8,
-          "detail": "Average volume 14,165,890 shares/day \u2014 deep liquidity; getting out is not the problem",
+          "detail": "Average volume 14,430,601 shares/day \u2014 deep liquidity; getting out is not the problem",
           "available": true
         }
       ],
@@ -14725,15 +14726,15 @@
     "name": "Micron Technology, Inc.",
     "sector": "Technology",
     "industry": "Semiconductors",
-    "price": 690.46,
+    "price": 729.22,
     "pe": 9.3,
     "shortInt": "2.1%",
     "shortRatio": 0.8,
     "earningsDate": "2026-12-17",
-    "daysToEarnings": 15,
+    "daysToEarnings": 14,
     "excluded": true,
     "excludedReasons": [
-      "Price $690.46 above the $30 maximum"
+      "Price $729.22 above the $30 maximum"
     ],
     "earningsMove": {
       "avgAbsMovePct": 4.7,
@@ -14767,7 +14768,7 @@
           "label": "Catalyst (dated earnings event \u2264 ~30d)",
           "max": 15,
           "points": 15,
-          "detail": "Earnings in 15 days \u2014 in the entry sweet spot \u2014 close enough to ignite, far enough to position",
+          "detail": "Earnings in 14 days \u2014 in the entry sweet spot \u2014 close enough to ignite, far enough to position",
           "available": true
         },
         {
@@ -14799,7 +14800,7 @@
           "label": "Liquidity (average daily volume)",
           "max": 10,
           "points": 10,
-          "detail": "Average volume 29,709,114 shares/day \u2014 deep liquidity; getting out is not the problem",
+          "detail": "Average volume 30,105,162 shares/day \u2014 deep liquidity; getting out is not the problem",
           "available": true
         }
       ],
@@ -14994,12 +14995,12 @@
     "name": "FuelCell Energy, Inc.",
     "sector": "Industrials",
     "industry": "Electrical Equipment & Parts",
-    "price": 8.36,
+    "price": 10.72,
     "pe": -1,
     "shortInt": "27.8%",
     "shortRatio": 3.7,
     "earningsDate": "2026-12-17",
-    "daysToEarnings": 15,
+    "daysToEarnings": 14,
     "excluded": true,
     "excludedReasons": [
       "Short interest 27.8% of float above the 10% maximum"
@@ -15036,7 +15037,7 @@
           "label": "Catalyst (dated earnings event \u2264 ~30d)",
           "max": 15,
           "points": 15,
-          "detail": "Earnings in 15 days \u2014 in the entry sweet spot \u2014 close enough to ignite, far enough to position",
+          "detail": "Earnings in 14 days \u2014 in the entry sweet spot \u2014 close enough to ignite, far enough to position",
           "available": true
         },
         {
@@ -15068,7 +15069,7 @@
           "label": "Liquidity (average daily volume)",
           "max": 10,
           "points": 8,
-          "detail": "Average volume 6,409,606 shares/day \u2014 deep liquidity; getting out is not the problem",
+          "detail": "Average volume 6,327,164 shares/day \u2014 deep liquidity; getting out is not the problem",
           "available": true
         }
       ],
@@ -15083,15 +15084,15 @@
     "name": "Delta Air Lines, Inc.",
     "sector": "Industrials",
     "industry": "Airlines",
-    "price": 83.83,
-    "pe": 16.4,
+    "price": 82.79,
+    "pe": 16.5,
     "shortInt": "2.4%",
     "shortRatio": 2.4,
     "earningsDate": "2027-01-13",
-    "daysToEarnings": 42,
+    "daysToEarnings": 41,
     "excluded": true,
     "excludedReasons": [
-      "Price $83.83 above the $30 maximum"
+      "Price $82.79 above the $30 maximum"
     ],
     "earningsMove": {
       "avgAbsMovePct": 2.1,
@@ -15125,7 +15126,7 @@
           "label": "Catalyst (dated earnings event \u2264 ~30d)",
           "max": 15,
           "points": 0,
-          "detail": "Next earnings ~42 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
+          "detail": "Next earnings ~41 days out \u2014 outside the ~30-day squeeze window. Fuel without a near catalyst is just a crowded stock",
           "available": true
         },
         {
@@ -15157,7 +15158,7 @@
           "label": "Liquidity (average daily volume)",
           "max": 10,
           "points": 8,
-          "detail": "Average volume 6,675,460 shares/day \u2014 deep liquidity; getting out is not the problem",
+          "detail": "Average volume 6,711,732 shares/day \u2014 deep liquidity; getting out is not the problem",
           "available": true
         }
       ],
