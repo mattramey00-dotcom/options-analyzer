@@ -477,19 +477,6 @@
    "gradedOn": "2026-11-25"
   },
   {
-   "ticker": "WBD",
-   "name": "Warner Bros. Discovery Inc",
-   "earningsDate": "2026-11-05",
-   "snappedOn": "2026-11-04",
-   "price": 30.95,
-   "earningsScore": null,
-   "squeezeScore": 42,
-   "direction": null,
-   "expectedMovePct": null,
-   "graded": false,
-   "seeded": true
-  },
-  {
    "ticker": "TAP",
    "name": "Molson Coors Beverage Company",
    "earningsDate": "2026-11-05",
@@ -1482,7 +1469,13 @@
    "squeezeScore": 51,
    "direction": null,
    "expectedMovePct": null,
-   "graded": false
+   "graded": true,
+   "preClose": 2.89,
+   "postClose": 2.52,
+   "movePct": -12.8,
+   "premiumRead": null,
+   "squeezeRead": "fell",
+   "gradedOn": "2026-12-04"
   },
   {
    "ticker": "CHPT",
@@ -1540,6 +1533,36 @@
    "price": 9.84,
    "earningsScore": null,
    "squeezeScore": 80,
+   "direction": null,
+   "expectedMovePct": null,
+   "graded": true,
+   "preClose": 10.79,
+   "postClose": 7.19,
+   "movePct": -33.4,
+   "premiumRead": null,
+   "squeezeRead": "fell",
+   "gradedOn": "2026-12-04"
+  },
+  {
+   "ticker": "GME",
+   "name": "GameStop Corp.",
+   "earningsDate": "2026-12-08",
+   "snappedOn": "2026-12-04",
+   "price": 25.43,
+   "earningsScore": 45,
+   "squeezeScore": 56,
+   "direction": "mixed",
+   "expectedMovePct": 0.3,
+   "graded": false
+  },
+  {
+   "ticker": "CHWY",
+   "name": "Chewy, Inc.",
+   "earningsDate": "2026-12-09",
+   "snappedOn": "2026-12-04",
+   "price": 20.43,
+   "earningsScore": null,
+   "squeezeScore": 62,
    "direction": null,
    "expectedMovePct": null,
    "graded": false
