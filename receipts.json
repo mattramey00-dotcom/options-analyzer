@@ -1487,7 +1487,13 @@
    "squeezeScore": 73,
    "direction": null,
    "expectedMovePct": null,
-   "graded": false
+   "graded": true,
+   "preClose": 8.86,
+   "postClose": 9.4,
+   "movePct": 6.1,
+   "premiumRead": null,
+   "squeezeRead": "fired",
+   "gradedOn": "2026-12-05"
   },
   {
    "ticker": "CLF",
