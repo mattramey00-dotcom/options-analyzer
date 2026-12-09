@@ -1572,6 +1572,42 @@
    "direction": null,
    "expectedMovePct": null,
    "graded": false
+  },
+  {
+   "ticker": "BB",
+   "name": "BlackBerry Limited",
+   "earningsDate": "2026-12-17",
+   "snappedOn": "2026-12-09",
+   "price": 11.12,
+   "earningsScore": null,
+   "squeezeScore": 51,
+   "direction": null,
+   "expectedMovePct": null,
+   "graded": false
+  },
+  {
+   "ticker": "MU",
+   "name": "Micron Technology, Inc.",
+   "earningsDate": "2026-12-17",
+   "snappedOn": "2026-12-09",
+   "price": 665.15,
+   "earningsScore": null,
+   "squeezeScore": 36,
+   "direction": null,
+   "expectedMovePct": null,
+   "graded": false
+  },
+  {
+   "ticker": "FCEL",
+   "name": "FuelCell Energy, Inc.",
+   "earningsDate": "2026-12-17",
+   "snappedOn": "2026-12-09",
+   "price": 8.86,
+   "earningsScore": null,
+   "squeezeScore": 87,
+   "direction": null,
+   "expectedMovePct": null,
+   "graded": false
   }
  ]
 }
