@@ -1559,7 +1559,13 @@
    "squeezeScore": 56,
    "direction": "mixed",
    "expectedMovePct": 0.3,
-   "graded": false
+   "graded": true,
+   "preClose": 25.7,
+   "postClose": 25.33,
+   "movePct": -1.4,
+   "premiumRead": "cheap",
+   "squeezeRead": "flat",
+   "gradedOn": "2026-12-10"
   },
   {
    "ticker": "CHWY",
@@ -1607,6 +1613,18 @@
    "squeezeScore": 87,
    "direction": null,
    "expectedMovePct": null,
+   "graded": false
+  },
+  {
+   "ticker": "CCL",
+   "name": "Carnival Corporation Ltd.",
+   "earningsDate": "2026-12-18",
+   "snappedOn": "2026-12-10",
+   "price": 29.8,
+   "earningsScore": 57,
+   "squeezeScore": 44,
+   "direction": "mixed",
+   "expectedMovePct": 0.4,
    "graded": false
   }
  ]
