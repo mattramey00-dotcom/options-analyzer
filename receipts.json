@@ -1577,7 +1577,13 @@
    "squeezeScore": 62,
    "direction": null,
    "expectedMovePct": null,
-   "graded": false
+   "graded": true,
+   "preClose": 20.57,
+   "postClose": 25.78,
+   "movePct": 25.3,
+   "premiumRead": null,
+   "squeezeRead": "fired",
+   "gradedOn": "2026-12-11"
   },
   {
    "ticker": "BB",
