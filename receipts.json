@@ -1595,7 +1595,13 @@
    "squeezeScore": 51,
    "direction": null,
    "expectedMovePct": null,
-   "graded": false
+   "graded": true,
+   "preClose": 11.44,
+   "postClose": 12.72,
+   "movePct": 11.2,
+   "premiumRead": null,
+   "squeezeRead": "fired",
+   "gradedOn": "2026-12-19"
   },
   {
    "ticker": "MU",
@@ -1607,7 +1613,13 @@
    "squeezeScore": 36,
    "direction": null,
    "expectedMovePct": null,
-   "graded": false
+   "graded": true,
+   "preClose": 801.79,
+   "postClose": 806.37,
+   "movePct": 0.6,
+   "premiumRead": null,
+   "squeezeRead": null,
+   "gradedOn": "2026-12-19"
   },
   {
    "ticker": "FCEL",
@@ -1619,7 +1631,13 @@
    "squeezeScore": 87,
    "direction": null,
    "expectedMovePct": null,
-   "graded": false
+   "graded": true,
+   "preClose": 8.02,
+   "postClose": 7.01,
+   "movePct": -12.7,
+   "premiumRead": null,
+   "squeezeRead": "fell",
+   "gradedOn": "2026-12-19"
   },
   {
    "ticker": "CCL",
